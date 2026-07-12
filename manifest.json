@@ -1,0 +1,30 @@
+{
+  "id": "hipaa-training-compliance-auditor",
+  "title": "Hipaa Training Compliance Auditor App",
+  "industry": "Healthcare & Life Sciences",
+  "industryId": "healthcare-life-sciences",
+  "specialization": "Hipaa Training Compliance Auditor",
+  "sourcePlatformGroup": "health-admin-billing-platform",
+  "sources": [
+    "AIHIPAATrainingComplianceAuditor",
+    "AIHealthcareBillingOptimizer",
+    "AIMedicalDeviceComplianceManager",
+    "healthcare"
+  ],
+  "featureCount": 325,
+  "candidateFeatureCount": 427,
+  "eliminatedSimilarFeatures": 102,
+  "evidenceCount": 840,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 1,
+    "seededTables": 12,
+    "seededRows": 194
+  },
+  "visibleFeatureCount": 28,
+  "featureVisibilityMode": "seeded-or-ai"
+}
