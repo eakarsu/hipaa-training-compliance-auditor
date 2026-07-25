@@ -11,12 +11,12 @@
     "AIMedicalDeviceComplianceManager",
     "healthcare"
   ],
-  "featureCount": 303,
-  "candidateFeatureCount": 404,
-  "eliminatedSimilarFeatures": 101,
-  "evidenceCount": 889,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "featureCount": 341,
+  "candidateFeatureCount": 441,
+  "eliminatedSimilarFeatures": 100,
+  "evidenceCount": 969,
+  "aiPageCount": 81,
+  "sourceAIPageCount": 81,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -25,6 +25,6 @@
     "seededTables": 12,
     "seededRows": 194
   },
-  "visibleFeatureCount": 28,
+  "visibleFeatureCount": 96,
   "featureVisibilityMode": "seeded-or-ai"
 }

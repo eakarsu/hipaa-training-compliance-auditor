@@ -71,6 +71,32 @@
     ]
   },
   {
+    "name": "Access Control Review",
+    "canonicalKey": "access control review",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/review-access-control"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:274",
+        "route": "/ai/review-access-control",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Adaptive Training Path",
     "canonicalKey": "adaptive path training",
     "aliases": [],
@@ -92,6 +118,32 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "backend/src/routes/ai.js:1067",
         "route": "/adaptive-training-path",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Adaptive Training Path Pass 5",
+    "canonicalKey": "5 adaptive pass path training",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/adaptive-training-path"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:523",
+        "route": "/ai/adaptive-training-path",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -127,9 +179,11 @@
     "canonicalKey": "aging predictor",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/advanced-ai?tool=aging-predictor",
       "/aging-predictor"
     ],
     "sourceProjects": [
@@ -139,6 +193,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AdvancedAIToolsPage.js:363",
+        "route": "/advanced-ai?tool=aging-predictor",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -210,6 +271,32 @@
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "frontend/src/pages/AgingReportsPage.js",
         "route": "/AgingReportsPage",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "AI Medical Scribe",
+    "canonicalKey": "ai medical scribe",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/dashboard/ai/scribe"
+    ],
+    "sourceProjects": [
+      "healthcare"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "healthcare",
+        "path": "src/app/dashboard/ai/scribe/page.tsx:1",
+        "route": "/dashboard/ai/scribe",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -388,6 +475,32 @@
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "backend/routes/gap-no-webhook-surface-for-payer-event.js:13",
         "route": "aiRateLimiter",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "AI Remediation Micro Course",
+    "canonicalKey": "ai course micro remediation",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-remediation"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:469",
+        "route": "/ai/generate-remediation",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -674,6 +787,32 @@
         "sourceProject": "AIMedicalDeviceComplianceManager",
         "path": "client/src/App.jsx:173",
         "route": "/ai-tools?cat=training",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "AI Training Auto Enroller",
+    "canonicalKey": "ai auto enroller training",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/auto-enroll-training"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:429",
+        "route": "/ai/auto-enroll-training",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -1444,9 +1583,11 @@
     "canonicalKey": "appeal generator",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/advanced-ai?tool=appeal-generator",
       "/appeal-generator"
     ],
     "sourceProjects": [
@@ -1456,6 +1597,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AdvancedAIToolsPage.js:344",
+        "route": "/advanced-ai?tool=appeal-generator",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -1614,13 +1762,67 @@
     ]
   },
   {
+    "name": "Assessment Framework Builder",
+    "canonicalKey": "assessment builder framework",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-assessment"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:225",
+        "route": "/ai/generate-assessment",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Audit Activity Summary",
+    "canonicalKey": "activity audit summary",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools?cat=audit&tool=audit-summary"
+    ],
+    "sourceProjects": [
+      "AIMedicalDeviceComplianceManager"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:299",
+        "route": "/ai-tools?cat=audit&tool=audit-summary",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Audit Anomaly Detection",
     "canonicalKey": "anomaly audit detection",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=audit&tool=audit-anomaly-detection",
       "/audit-anomaly-detection"
     ],
     "sourceProjects": [
@@ -1631,10 +1833,43 @@
     ],
     "evidence": [
       {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:291",
+        "route": "/ai-tools?cat=audit&tool=audit-anomaly-detection",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
         "path": "server/routes/ai.js:740",
         "route": "/audit-anomaly-detection",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Audit Log Analysis",
+    "canonicalKey": "analysis audit log",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/analyze-audit-logs"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:321",
+        "route": "/ai/analyze-audit-logs",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -1787,6 +2022,41 @@
         "sourceProject": "AIMedicalDeviceComplianceManager",
         "path": "server/routes/ai.js:301",
         "route": "/audit-report",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Audit Report Generator",
+    "canonicalKey": "audit generator report",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools?cat=device&tool=audit-report",
+      "/ai/generate-audit-report"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor",
+      "AIMedicalDeviceComplianceManager"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:112",
+        "route": "/ai/generate-audit-report",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:57",
+        "route": "/ai-tools?cat=device&tool=audit-report",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -2008,6 +2278,58 @@
     ]
   },
   {
+    "name": "Baa Compliance Monitor",
+    "canonicalKey": "baa compliance monitor",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/monitor-baa"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:336",
+        "route": "/ai/monitor-baa",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Baa Renewal Drafter",
+    "canonicalKey": "baa drafter renewal",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/draft-baa-renewal"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:457",
+        "route": "/ai/draft-baa-renewal",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Baa Renewals",
     "canonicalKey": "baa renewal",
     "aliases": [],
@@ -2053,6 +2375,7 @@
     "canonicalKey": "baa review",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
@@ -2067,6 +2390,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:143",
+        "route": "/ai/baa-review",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
@@ -2211,6 +2541,32 @@
     ]
   },
   {
+    "name": "Breach Tabletop Simulation",
+    "canonicalKey": "breach simulation tabletop",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/breach-simulation"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:497",
+        "route": "/ai/breach-simulation",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Calibration",
     "canonicalKey": "calibration",
     "aliases": [
@@ -2269,9 +2625,11 @@
     "canonicalKey": "analysis calibration drift",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=calibration&tool=calibration-drift-analysis",
       "/calibration-drift-analysis"
     ],
     "sourceProjects": [
@@ -2281,6 +2639,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:278",
+        "route": "/ai-tools?cat=calibration&tool=calibration-drift-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -2295,9 +2660,11 @@
     "canonicalKey": "calibration optimizer schedule",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=calibration&tool=calibration-schedule-optimizer",
       "/calibration-schedule-optimizer"
     ],
     "sourceProjects": [
@@ -2307,6 +2674,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:270",
+        "route": "/ai-tools?cat=calibration&tool=calibration-schedule-optimizer",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -2417,6 +2791,32 @@
         "sourceProject": "AIMedicalDeviceComplianceManager",
         "path": "server/routes/ai.js:1113",
         "route": "/capa-effectiveness",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Capa Effectiveness Review",
+    "canonicalKey": "capa effectiveness review",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools?cat=capa&tool=capa-effectiveness"
+    ],
+    "sourceProjects": [
+      "AIMedicalDeviceComplianceManager"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:173",
+        "route": "/ai-tools?cat=capa&tool=capa-effectiveness",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -2921,9 +3321,11 @@
     "canonicalKey": "analysis change impact",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=change-control&tool=change-impact-analysis",
       "/change-impact-analysis"
     ],
     "sourceProjects": [
@@ -2933,6 +3335,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:249",
+        "route": "/ai-tools?cat=change-control&tool=change-impact-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -2992,9 +3401,11 @@
     "canonicalKey": "assessment change risk",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=change-control&tool=change-risk-assessment",
       "/change-risk-assessment"
     ],
     "sourceProjects": [
@@ -3004,6 +3415,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:257",
+        "route": "/ai-tools?cat=change-control&tool=change-risk-assessment",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -3244,9 +3662,11 @@
     "canonicalKey": "assessment checklist",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=standards&tool=checklist-assessment",
       "/checklist-assessment"
     ],
     "sourceProjects": [
@@ -3256,6 +3676,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:102",
+        "route": "/ai-tools?cat=standards&tool=checklist-assessment",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -3287,6 +3714,32 @@
         "sourceProject": "AIMedicalDeviceComplianceManager",
         "path": "server/routes/ai.js:624",
         "route": "/checklist-auto-generate",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Checklist Auto Generator",
+    "canonicalKey": "auto checklist generator",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools?cat=standards&tool=checklist-auto-generate"
+    ],
+    "sourceProjects": [
+      "AIMedicalDeviceComplianceManager"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:94",
+        "route": "/ai-tools?cat=standards&tool=checklist-auto-generate",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -3339,10 +3792,12 @@
     "canonicalKey": "claim prioritizer",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation"
     ],
     "routes": [
+      "/advanced-ai?tool=claim-prioritizer",
       "/claim-prioritizer"
     ],
     "sourceProjects": [
@@ -3352,6 +3807,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AdvancedAIToolsPage.js:386",
+        "route": "/advanced-ai?tool=claim-prioritizer",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -3536,9 +3998,11 @@
     "canonicalKey": "advisor classification",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=device&tool=classification-advisor",
       "/classification-advisor"
     ],
     "sourceProjects": [
@@ -3548,6 +4012,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:49",
+        "route": "/ai-tools?cat=device&tool=classification-advisor",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -3721,10 +4192,12 @@
     "canonicalKey": "coding recommender",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation"
     ],
     "routes": [
+      "/advanced-ai?tool=coding-recommender",
       "/coding-recommender"
     ],
     "sourceProjects": [
@@ -3734,6 +4207,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AdvancedAIToolsPage.js:278",
+        "route": "/advanced-ai?tool=coding-recommender",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -3788,9 +4268,11 @@
     "canonicalKey": "analysis complaint",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=field-action&tool=complaint-analysis",
       "/complaint-analysis"
     ],
     "sourceProjects": [
@@ -3800,6 +4282,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:338",
+        "route": "/ai-tools?cat=field-action&tool=complaint-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -3851,9 +4340,11 @@
     "canonicalKey": "analysis compliance",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=device&tool=compliance-analysis",
       "/compliance-analysis"
     ],
     "sourceProjects": [
@@ -3864,6 +4355,13 @@
     ],
     "evidence": [
       {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:17",
+        "route": "/ai-tools?cat=device&tool=compliance-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
         "path": "server/routes/ai.js:84",
@@ -3873,13 +4371,41 @@
     ]
   },
   {
+    "name": "Compliance Check",
+    "canonicalKey": "check compliance",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/check-compliance"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:34",
+        "route": "/ai/check-compliance",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Compliance Checker",
     "canonicalKey": "checker compliance",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/advanced-ai?tool=compliance-checker",
       "/compliance-checker"
     ],
     "sourceProjects": [
@@ -3889,6 +4415,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AdvancedAIToolsPage.js:317",
+        "route": "/advanced-ai?tool=compliance-checker",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -4095,14 +4628,42 @@
     ]
   },
   {
+    "name": "Continuous Compliance Narrative Pass 5",
+    "canonicalKey": "5 compliance continuous narrative pass",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/continuous-compliance-narrative"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:537",
+        "route": "/ai/continuous-compliance-narrative",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Contract Analyzer",
     "canonicalKey": "analyzer contract",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation"
     ],
     "routes": [
+      "/advanced-ai?tool=contract-analyzer",
       "/contract-analyzer"
     ],
     "sourceProjects": [
@@ -4112,6 +4673,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AdvancedAIToolsPage.js:298",
+        "route": "/advanced-ai?tool=contract-analyzer",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -4166,6 +4734,32 @@
     ]
   },
   {
+    "name": "Course Content Generator",
+    "canonicalKey": "content course generator",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-course-content"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:192",
+        "route": "/ai/generate-course-content",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Courses",
     "canonicalKey": "course",
     "aliases": [],
@@ -4201,6 +4795,32 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/App.jsx:393",
         "route": "/courses",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Deadline Prioritizer",
+    "canonicalKey": "deadline prioritizer",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/prioritize-deadlines"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:307",
+        "route": "/ai/prioritize-deadlines",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -4313,10 +4933,12 @@
     "canonicalKey": "analyzer denial",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation"
     ],
     "routes": [
+      "/advanced-ai?tool=denial-analyzer",
       "/denial-analyzer"
     ],
     "sourceProjects": [
@@ -4326,6 +4948,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AdvancedAIToolsPage.js:258",
+        "route": "/advanced-ai?tool=denial-analyzer",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -4453,6 +5082,58 @@
     ]
   },
   {
+    "name": "Department Compliance Analysis",
+    "canonicalKey": "analysis compliance department",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/analyze-department"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:175",
+        "route": "/ai/analyze-department",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Department Deep Analysis Db Backed",
+    "canonicalKey": "analysis backed db deep department",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/analyze-department-deep"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:417",
+        "route": "/ai/analyze-department-deep",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Detect Access Anomalies",
     "canonicalKey": "access anomaly detect",
     "aliases": [],
@@ -4492,9 +5173,11 @@
     "canonicalKey": "check compliance document",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=documents&tool=document-compliance-check",
       "/document-compliance-check"
     ],
     "sourceProjects": [
@@ -4504,6 +5187,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:131",
+        "route": "/ai-tools?cat=documents&tool=document-compliance-check",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -4518,9 +5208,11 @@
     "canonicalKey": "document generator",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=documents&tool=document-generator",
       "/document-generator"
     ],
     "sourceProjects": [
@@ -4531,10 +5223,61 @@
     ],
     "evidence": [
       {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:123",
+        "route": "/ai-tools?cat=documents&tool=document-generator",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
         "path": "server/routes/ai.js:823",
         "route": "/document-generator",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Document Review",
+    "canonicalKey": "document review",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-tools?cat=documents&tool=document-review",
+      "/ai/review-document",
+      "/document-review"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor",
+      "AIMedicalDeviceComplianceManager"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:241",
+        "route": "/ai/review-document",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:115",
+        "route": "/ai-tools?cat=documents&tool=document-review",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "server/routes/ai.js:249",
+        "route": "/document-review",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -4725,6 +5468,58 @@
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "frontend/src/components/Sidebar.js:42",
         "route": "",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Employee Deep Analysis Db Backed",
+    "canonicalKey": "analysis backed db deep employee",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/analyze-employee-deep"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:405",
+        "route": "/ai/analyze-employee-deep",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Employee Training Analysis",
+    "canonicalKey": "analysis employee training",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/analyze-employee"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:158",
+        "route": "/ai/analyze-employee",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -5058,10 +5853,12 @@
     "canonicalKey": "analysis gap",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
+      "/ai-tools?cat=standards&tool=gap-analysis",
       "/ai/gap-analysis",
       "/gap-analysis"
     ],
@@ -5073,6 +5870,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:81",
+        "route": "/ai/gap-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
@@ -5092,6 +5896,13 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/App.jsx:448",
         "route": "/ai/gap-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:70",
+        "route": "/ai-tools?cat=standards&tool=gap-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
@@ -6712,6 +7523,32 @@
     ]
   },
   {
+    "name": "Hipaa Compliant AI Assistant",
+    "canonicalKey": "ai assistant compliant hipaa",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/portal/chat"
+    ],
+    "sourceProjects": [
+      "healthcare"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "healthcare",
+        "path": "src/app/portal/chat/page.tsx:1",
+        "route": "/portal/chat",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Imaging Orders",
     "canonicalKey": "imaging order",
     "aliases": [],
@@ -6733,6 +7570,32 @@
         "sourceProject": "healthcare",
         "path": "src/app/(marketing)/features/imaging-orders/page.tsx",
         "route": "/features/imaging-orders",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Incident Investigation",
+    "canonicalKey": "incident investigation",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/investigate-incident"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:353",
+        "route": "/ai/investigate-incident",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -6774,6 +7637,32 @@
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/App.jsx:452",
+        "route": "/ai/incident-response",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Incident Response Advisor",
+    "canonicalKey": "advisor incident response",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/incident-response"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:65",
         "route": "/ai/incident-response",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -8179,9 +9068,11 @@
     "canonicalKey": "assistant investigation ncr",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=ncr&tool=ncr-investigation-assistant",
       "/ncr-investigation-assistant"
     ],
     "sourceProjects": [
@@ -8191,6 +9082,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:228",
+        "route": "/ai-tools?cat=ncr&tool=ncr-investigation-assistant",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -8205,9 +9103,11 @@
     "canonicalKey": "analysis ncr trend",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=ncr&tool=ncr-trend-analysis",
       "/ncr-trend-analysis"
     ],
     "sourceProjects": [
@@ -8217,6 +9117,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:236",
+        "route": "/ai-tools?cat=ncr&tool=ncr-trend-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -8761,6 +9668,32 @@
     ]
   },
   {
+    "name": "Phi Access Anomaly Detector",
+    "canonicalKey": "access anomaly detector phi",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/detect-access-anomalies"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:443",
+        "route": "/ai/detect-access-anomalies",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Phi Inventory",
     "canonicalKey": "inventory phi",
     "aliases": [],
@@ -8789,6 +9722,32 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/App.jsx:1629",
         "route": "/phi-inventory",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Phi Risk Assessment",
+    "canonicalKey": "assessment phi risk",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/analyze-phi-risk"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:257",
+        "route": "/ai/analyze-phi-risk",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -9008,6 +9967,84 @@
     ]
   },
   {
+    "name": "Policy Gap Analysis Pass 5",
+    "canonicalKey": "5 analysis gap pass policy",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/policy-gap-analysis"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:512",
+        "route": "/ai/policy-gap-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Policy Generator",
+    "canonicalKey": "generator policy",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-policy"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:4",
+        "route": "/ai/generate-policy",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Policy Validator",
+    "canonicalKey": "policy validator",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/validate-policy"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:387",
+        "route": "/ai/validate-policy",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Portal",
     "canonicalKey": "portal",
     "aliases": [],
@@ -9100,9 +10137,11 @@
     "canonicalKey": "finder predicate",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=device&tool=predicate-finder",
       "/predicate-finder"
     ],
     "sourceProjects": [
@@ -9112,6 +10151,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:41",
+        "route": "/ai-tools?cat=device&tool=predicate-finder",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -9319,9 +10365,11 @@
     "canonicalKey": "auth prediction prior",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/advanced-ai?tool=prior-auth-prediction",
       "/prior-auth-prediction"
     ],
     "sourceProjects": [
@@ -9331,6 +10379,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AdvancedAIToolsPage.js:421",
+        "route": "/advanced-ai?tool=prior-auth-prediction",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -9369,11 +10424,15 @@
     "canonicalKey": "authorization prior",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/dashboard/billing/prior-auth"
+    ],
     "sourceProjects": [
-      "AIHealthcareBillingOptimizer"
+      "AIHealthcareBillingOptimizer",
+      "healthcare"
     ],
     "consolidatedFromApps": [
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
@@ -9384,6 +10443,13 @@
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "frontend/src/components/Sidebar.js:19",
         "route": "",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "healthcare",
+        "path": "src/app/dashboard/billing/prior-auth/page.tsx:1",
+        "route": "/dashboard/billing/prior-auth",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -9852,6 +10918,32 @@
     ]
   },
   {
+    "name": "Quiz Generator",
+    "canonicalKey": "generator quiz",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-quiz"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:19",
+        "route": "/ai/generate-quiz",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Read",
     "canonicalKey": "read",
     "aliases": [],
@@ -10000,9 +11092,11 @@
     "canonicalKey": "recall response",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=field-action&tool=recall-response",
       "/recall-response"
     ],
     "sourceProjects": [
@@ -10012,6 +11106,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:324",
+        "route": "/ai-tools?cat=field-action&tool=recall-response",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -10442,26 +11543,26 @@
     "canonicalKey": "pathway regulatory",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=device&tool=regulatory-pathway",
       "/regulatory-pathway"
     ],
     "sourceProjects": [
-      "AIAcceleratedrug",
       "AIMedicalDeviceComplianceManager"
     ],
     "consolidatedFromApps": [
-      "healthcare-life-sciences/acceleratedrug",
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AIAcceleratedrug",
-        "path": "backend/src/routes/ai.js:1185",
-        "route": "/regulatory-pathway",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:33",
+        "route": "/ai-tools?cat=device&tool=regulatory-pathway",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "api",
@@ -10636,9 +11737,11 @@
     "canonicalKey": "forecaster revenue",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/advanced-ai?tool=revenue-forecaster",
       "/revenue-forecaster"
     ],
     "sourceProjects": [
@@ -10648,6 +11751,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AdvancedAIToolsPage.js:444",
+        "route": "/advanced-ai?tool=revenue-forecaster",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -10695,33 +11805,22 @@
   {
     "name": "Review Document",
     "canonicalKey": "document review",
-    "aliases": [
-      "Document Review"
-    ],
+    "aliases": [],
     "kinds": [
       "api",
       "page"
     ],
     "routes": [
       "/ai/review-document",
-      "/document-review",
       "/review-document"
     ],
     "sourceProjects": [
-      "AIHIPAATrainingComplianceAuditor",
-      "AIMedicalDeviceComplianceManager"
+      "AIHIPAATrainingComplianceAuditor"
     ],
     "consolidatedFromApps": [
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:249",
-        "route": "/document-review",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
       {
         "kind": "api",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
@@ -10734,6 +11833,32 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/App.jsx:157",
         "route": "/ai/review-document",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Risk Analysis",
+    "canonicalKey": "analysis risk",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/analyze-risk"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:49",
+        "route": "/ai/analyze-risk",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -10824,9 +11949,11 @@
     "canonicalKey": "analysis matrix risk",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=risk&tool=risk-matrix-analysis",
       "/risk-matrix-analysis"
     ],
     "sourceProjects": [
@@ -10836,6 +11963,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:152",
+        "route": "/ai-tools?cat=risk&tool=risk-matrix-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -10850,9 +11984,11 @@
     "canonicalKey": "advisor mitigation risk",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=risk&tool=risk-mitigation-advisor",
       "/risk-mitigation-advisor"
     ],
     "sourceProjects": [
@@ -10863,6 +11999,13 @@
     ],
     "evidence": [
       {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:144",
+        "route": "/ai-tools?cat=risk&tool=risk-mitigation-advisor",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
         "path": "server/routes/ai.js:933",
@@ -10872,13 +12015,41 @@
     ]
   },
   {
+    "name": "Risk Mitigation Planner",
+    "canonicalKey": "mitigation planner risk",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/plan-risk-mitigation"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:370",
+        "route": "/ai/plan-risk-mitigation",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Risk Prediction",
     "canonicalKey": "prediction risk",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=device&tool=risk-prediction",
       "/risk-prediction"
     ],
     "sourceProjects": [
@@ -10888,6 +12059,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:25",
+        "route": "/ai-tools?cat=device&tool=risk-prediction",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -10964,6 +12142,32 @@
     ]
   },
   {
+    "name": "Root Cause Analyzer",
+    "canonicalKey": "analyzer cause root",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools?cat=capa&tool=capa-root-cause"
+    ],
+    "sourceProjects": [
+      "AIMedicalDeviceComplianceManager"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:165",
+        "route": "/ai-tools?cat=capa&tool=capa-root-cause",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Routes D Ts",
     "canonicalKey": "d route ts",
     "aliases": [],
@@ -11011,6 +12215,32 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "backend/src/routes/ai.js:964",
         "route": "/run-reminder-job",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Sanction Advisor",
+    "canonicalKey": "advisor sanction",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/recommend-sanction"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:291",
+        "route": "/ai/recommend-sanction",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -11140,6 +12370,7 @@
     "canonicalKey": "assessment security",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
@@ -11154,6 +12385,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:128",
+        "route": "/ai/security-assessment",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
@@ -11320,9 +12558,11 @@
     "canonicalKey": "comparison standard",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=standards&tool=standard-comparison",
       "/standard-comparison"
     ],
     "sourceProjects": [
@@ -11332,6 +12572,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:86",
+        "route": "/ai-tools?cat=standards&tool=standard-comparison",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -11346,9 +12593,11 @@
     "canonicalKey": "interpreter standard",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=standards&tool=standard-interpreter",
       "/standard-interpreter"
     ],
     "sourceProjects": [
@@ -11358,6 +12607,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:78",
+        "route": "/ai-tools?cat=standards&tool=standard-interpreter",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -11441,9 +12697,11 @@
     "canonicalKey": "review submission",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=field-action&tool=submission-review",
       "/submission-review"
     ],
     "sourceProjects": [
@@ -11453,6 +12711,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:312",
+        "route": "/ai-tools?cat=field-action&tool=submission-review",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -11527,9 +12792,11 @@
     "canonicalKey": "audit prep supplier",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=suppliers&tool=supplier-audit-prep",
       "/supplier-audit-prep"
     ],
     "sourceProjects": [
@@ -11539,6 +12806,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:215",
+        "route": "/ai-tools?cat=suppliers&tool=supplier-audit-prep",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -11553,9 +12827,11 @@
     "canonicalKey": "assessment risk supplier",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=suppliers&tool=supplier-risk-assessment",
       "/supplier-risk-assessment"
     ],
     "sourceProjects": [
@@ -11565,6 +12841,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:207",
+        "route": "/ai-tools?cat=suppliers&tool=supplier-risk-assessment",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -12028,9 +13311,11 @@
     "canonicalKey": "analysis gap training",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=training&tool=training-gap-analysis",
       "/training-gap-analysis"
     ],
     "sourceProjects": [
@@ -12040,6 +13325,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:186",
+        "route": "/ai-tools?cat=training&tool=training-gap-analysis",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -12054,9 +13346,11 @@
     "canonicalKey": "generator plan training",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?cat=training&tool=training-plan-generator",
       "/training-plan-generator"
     ],
     "sourceProjects": [
@@ -12066,6 +13360,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "client/src/pages/AIToolsPage.jsx:194",
+        "route": "/ai-tools?cat=training&tool=training-plan-generator",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -12113,6 +13414,58 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/App.jsx:453",
         "route": "/ai/training-recommendation",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Training Recommender",
+    "canonicalKey": "recommender training",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/training-recommendation"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:96",
+        "route": "/ai/training-recommendation",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Training Record Analysis",
+    "canonicalKey": "analysis record training",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/analyze-training-records"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:208",
+        "route": "/ai/analyze-training-records",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -12490,6 +13843,7 @@
     "canonicalKey": "assessment security vendor",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
@@ -12504,6 +13858,13 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/aiConfig.js:481",
+        "route": "/ai/vendor-security-assessment",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",

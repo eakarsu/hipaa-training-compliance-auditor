@@ -3,7 +3,7 @@
 Industry: **Healthcare & Life Sciences**  
 Specialization: **Hipaa Training Compliance Auditor**
 
-This standalone application consolidates source-backed capabilities into 303 optimized features, including 28 visible data-backed or AI-enabled views. Its public demo SQLite database contains 194 sanitized source rows across 12 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 341 optimized features, including 96 visible data-backed or AI-enabled views. Its public demo SQLite database contains 194 sanitized source rows across 12 imported tables and 120 operational workflow records.
 
 ## Run locally
 
