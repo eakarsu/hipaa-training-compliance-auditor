@@ -3,62 +3,1935 @@
   "appId": "hipaa-training-compliance-auditor",
   "workflows": [
     {
-      "id":"claim-intake","title":"Healthcare Claim Intake","description":"Import or manually create claim batches, validate required billing fields, and route accepted items to a local queue.",
-      "fields":[{"key":"batchRef","label":"Batch Reference","type":"text","required":true},{"key":"source","label":"Intake Source","type":"select","required":true,"options":["Manual","Local CSV","Configured API"]},{"key":"payer","label":"Payer","type":"text","required":true},{"key":"claimCount","label":"Claim Count","type":"number","required":true},{"key":"serviceDate","label":"Service Date","type":"date","required":true}],
-      "states":["draft","validating","needs-correction","accepted","queued"],"transitions":[{"id":"validate","label":"Validate Batch","from":["draft","needs-correction"],"to":"validating"},{"id":"correct","label":"Request Correction","from":["validating"],"to":"needs-correction"},{"id":"accept","label":"Accept Items","from":["validating"],"to":"accepted"},{"id":"queue","label":"Push to Claims Queue","from":["accepted"],"to":"queued"}],
-      "seeds":[{"id":"claim-batch-1001","state":"draft","batchRef":"CLM-BATCH-0713","source":"Local CSV","payer":"North Valley Health Plan","claimCount":12,"serviceDate":"2026-07-08"}]
+      "id": "claim-intake",
+      "title": "Healthcare Claim Intake",
+      "description": "Import or manually create claim batches, validate required billing fields, and route accepted items to a local queue.",
+      "fields": [
+        {
+          "key": "batchRef",
+          "label": "Batch Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "source",
+          "label": "Intake Source",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Manual",
+            "Local CSV",
+            "Configured API"
+          ]
+        },
+        {
+          "key": "payer",
+          "label": "Payer",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "claimCount",
+          "label": "Claim Count",
+          "type": "number",
+          "required": true
+        },
+        {
+          "key": "serviceDate",
+          "label": "Service Date",
+          "type": "date",
+          "required": true
+        }
+      ],
+      "states": [
+        "draft",
+        "validating",
+        "needs-correction",
+        "accepted",
+        "queued"
+      ],
+      "transitions": [
+        {
+          "id": "validate",
+          "label": "Validate Batch",
+          "from": [
+            "draft",
+            "needs-correction"
+          ],
+          "to": "validating"
+        },
+        {
+          "id": "correct",
+          "label": "Request Correction",
+          "from": [
+            "validating"
+          ],
+          "to": "needs-correction"
+        },
+        {
+          "id": "accept",
+          "label": "Accept Items",
+          "from": [
+            "validating"
+          ],
+          "to": "accepted"
+        },
+        {
+          "id": "queue",
+          "label": "Push to Claims Queue",
+          "from": [
+            "accepted"
+          ],
+          "to": "queued"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "claim-intake-001",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — North Region — North Region",
+          "source": "Manual",
+          "payer": "North Valley Health Plan — North Region — North Region",
+          "claimCount": 12.0,
+          "serviceDate": "2026-07-08"
+        },
+        {
+          "id": "claim-intake-002",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Enterprise Account — Enterprise Account",
+          "source": "Local CSV",
+          "payer": "North Valley Health Plan — Enterprise Account — Enterprise Account",
+          "claimCount": 14.0,
+          "serviceDate": "2026-07-10"
+        },
+        {
+          "id": "claim-intake-003",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Quarterly Cycle — Quarterly Cycle",
+          "source": "Configured API",
+          "payer": "North Valley Health Plan — Quarterly Cycle — Quarterly Cycle",
+          "claimCount": 16.0,
+          "serviceDate": "2026-07-12"
+        },
+        {
+          "id": "claim-intake-004",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Priority Queue — Priority Queue",
+          "source": "Manual",
+          "payer": "North Valley Health Plan — Priority Queue — Priority Queue",
+          "claimCount": 18.0,
+          "serviceDate": "2026-07-14"
+        },
+        {
+          "id": "claim-intake-005",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Operations Review — Operations Review",
+          "source": "Local CSV",
+          "payer": "North Valley Health Plan — Operations Review — Operations Review",
+          "claimCount": 20.0,
+          "serviceDate": "2026-07-16"
+        },
+        {
+          "id": "claim-intake-006",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Customer Request — Customer Request",
+          "source": "Configured API",
+          "payer": "North Valley Health Plan — Customer Request — Customer Request",
+          "claimCount": 22.0,
+          "serviceDate": "2026-07-18"
+        },
+        {
+          "id": "claim-intake-007",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Compliance Check — Compliance Check",
+          "source": "Manual",
+          "payer": "North Valley Health Plan — Compliance Check — Compliance Check",
+          "claimCount": 24.0,
+          "serviceDate": "2026-07-20"
+        },
+        {
+          "id": "claim-intake-008",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Service Window — Service Window",
+          "source": "Local CSV",
+          "payer": "North Valley Health Plan — Service Window — Service Window",
+          "claimCount": 26.0,
+          "serviceDate": "2026-07-22"
+        },
+        {
+          "id": "claim-intake-009",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Quality Sample — Quality Sample",
+          "source": "Configured API",
+          "payer": "North Valley Health Plan — Quality Sample — Quality Sample",
+          "claimCount": 28.0,
+          "serviceDate": "2026-07-24"
+        },
+        {
+          "id": "claim-intake-010",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Management Review — Management Review",
+          "source": "Manual",
+          "payer": "North Valley Health Plan — Management Review — Management Review",
+          "claimCount": 30.0,
+          "serviceDate": "2026-07-26"
+        },
+        {
+          "id": "claim-intake-011",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Exception Follow-up — Exception Follow-up",
+          "source": "Local CSV",
+          "payer": "North Valley Health Plan — Exception Follow-up — Exception Follow-up",
+          "claimCount": 32.0,
+          "serviceDate": "2026-07-28"
+        },
+        {
+          "id": "claim-intake-012",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Evidence Package — Evidence Package",
+          "source": "Configured API",
+          "payer": "North Valley Health Plan — Evidence Package — Evidence Package",
+          "claimCount": 34.0,
+          "serviceDate": "2026-07-30"
+        },
+        {
+          "id": "claim-intake-013",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Planning Cycle — Planning Cycle",
+          "source": "Manual",
+          "payer": "North Valley Health Plan — Planning Cycle — Planning Cycle",
+          "claimCount": 36.0,
+          "serviceDate": "2026-08-01"
+        },
+        {
+          "id": "claim-intake-014",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Performance Review — Performance Review",
+          "source": "Local CSV",
+          "payer": "North Valley Health Plan — Performance Review — Performance Review",
+          "claimCount": 38.0,
+          "serviceDate": "2026-08-03"
+        },
+        {
+          "id": "claim-intake-015",
+          "state": "draft",
+          "batchRef": "CLM-BATCH-0713 — Final Verification — Final Verification",
+          "source": "Configured API",
+          "payer": "North Valley Health Plan — Final Verification — Final Verification",
+          "claimCount": 40.0,
+          "serviceDate": "2026-08-05"
+        }
+      ]
     },
     {
-      "id":"denial-prediction","title":"Pre-Submission Denial Review","description":"Score denial risk, explain contributing factors, recommend corrections, and require biller review before submission.",
-      "fields":[{"key":"claimRef","label":"Claim Reference","type":"text","required":true},{"key":"scoringMode","label":"Scoring Mode","type":"select","required":true,"options":["Local rules","Manual assessment","Configured AI provider"]},{"key":"riskThreshold","label":"Review Threshold","type":"number","required":true},{"key":"payer","label":"Payer","type":"text","required":true},{"key":"reviewer","label":"Biller Reviewer","type":"text","required":true}],
-      "states":["queued","scored","correction-recommended","review","cleared","held"],"transitions":[{"id":"score","label":"Score Claim","from":["queued"],"to":"scored"},{"id":"recommend","label":"Recommend Correction","from":["scored"],"to":"correction-recommended"},{"id":"review","label":"Start Biller Review","from":["scored","correction-recommended"],"to":"review"},{"id":"clear","label":"Clear for Submission","from":["review"],"to":"cleared"},{"id":"hold","label":"Hold Claim","from":["review"],"to":"held"}],
-      "seeds":[{"id":"denial-run-1001","state":"queued","claimRef":"HCFA-2026-9011","scoringMode":"Local rules","riskThreshold":65,"payer":"North Valley Health Plan","reviewer":"Avery Lewis"}]
+      "id": "denial-prediction",
+      "title": "Pre-Submission Denial Review",
+      "description": "Score denial risk, explain contributing factors, recommend corrections, and require biller review before submission.",
+      "fields": [
+        {
+          "key": "claimRef",
+          "label": "Claim Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "scoringMode",
+          "label": "Scoring Mode",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local rules",
+            "Manual assessment",
+            "Configured AI provider"
+          ]
+        },
+        {
+          "key": "riskThreshold",
+          "label": "Review Threshold",
+          "type": "number",
+          "required": true
+        },
+        {
+          "key": "payer",
+          "label": "Payer",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "reviewer",
+          "label": "Biller Reviewer",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "states": [
+        "queued",
+        "scored",
+        "correction-recommended",
+        "review",
+        "cleared",
+        "held"
+      ],
+      "transitions": [
+        {
+          "id": "score",
+          "label": "Score Claim",
+          "from": [
+            "queued"
+          ],
+          "to": "scored"
+        },
+        {
+          "id": "recommend",
+          "label": "Recommend Correction",
+          "from": [
+            "scored"
+          ],
+          "to": "correction-recommended"
+        },
+        {
+          "id": "review",
+          "label": "Start Biller Review",
+          "from": [
+            "scored",
+            "correction-recommended"
+          ],
+          "to": "review"
+        },
+        {
+          "id": "clear",
+          "label": "Clear for Submission",
+          "from": [
+            "review"
+          ],
+          "to": "cleared"
+        },
+        {
+          "id": "hold",
+          "label": "Hold Claim",
+          "from": [
+            "review"
+          ],
+          "to": "held"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "denial-prediction-001",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — North Region — North Region",
+          "scoringMode": "Local rules",
+          "riskThreshold": 65.0,
+          "payer": "North Valley Health Plan — North Region — North Region",
+          "reviewer": "Avery Lewis — North Region — North Region"
+        },
+        {
+          "id": "denial-prediction-002",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Enterprise Account — Enterprise Account",
+          "scoringMode": "Manual assessment",
+          "riskThreshold": 67.0,
+          "payer": "North Valley Health Plan — Enterprise Account — Enterprise Account",
+          "reviewer": "Avery Lewis — Enterprise Account — Enterprise Account"
+        },
+        {
+          "id": "denial-prediction-003",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Quarterly Cycle — Quarterly Cycle",
+          "scoringMode": "Configured AI provider",
+          "riskThreshold": 69.0,
+          "payer": "North Valley Health Plan — Quarterly Cycle — Quarterly Cycle",
+          "reviewer": "Avery Lewis — Quarterly Cycle — Quarterly Cycle"
+        },
+        {
+          "id": "denial-prediction-004",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Priority Queue — Priority Queue",
+          "scoringMode": "Local rules",
+          "riskThreshold": 71.0,
+          "payer": "North Valley Health Plan — Priority Queue — Priority Queue",
+          "reviewer": "Avery Lewis — Priority Queue — Priority Queue"
+        },
+        {
+          "id": "denial-prediction-005",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Operations Review — Operations Review",
+          "scoringMode": "Manual assessment",
+          "riskThreshold": 73.0,
+          "payer": "North Valley Health Plan — Operations Review — Operations Review",
+          "reviewer": "Avery Lewis — Operations Review — Operations Review"
+        },
+        {
+          "id": "denial-prediction-006",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Customer Request — Customer Request",
+          "scoringMode": "Configured AI provider",
+          "riskThreshold": 75.0,
+          "payer": "North Valley Health Plan — Customer Request — Customer Request",
+          "reviewer": "Avery Lewis — Customer Request — Customer Request"
+        },
+        {
+          "id": "denial-prediction-007",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Compliance Check — Compliance Check",
+          "scoringMode": "Local rules",
+          "riskThreshold": 77.0,
+          "payer": "North Valley Health Plan — Compliance Check — Compliance Check",
+          "reviewer": "Avery Lewis — Compliance Check — Compliance Check"
+        },
+        {
+          "id": "denial-prediction-008",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Service Window — Service Window",
+          "scoringMode": "Manual assessment",
+          "riskThreshold": 79.0,
+          "payer": "North Valley Health Plan — Service Window — Service Window",
+          "reviewer": "Avery Lewis — Service Window — Service Window"
+        },
+        {
+          "id": "denial-prediction-009",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Quality Sample — Quality Sample",
+          "scoringMode": "Configured AI provider",
+          "riskThreshold": 81.0,
+          "payer": "North Valley Health Plan — Quality Sample — Quality Sample",
+          "reviewer": "Avery Lewis — Quality Sample — Quality Sample"
+        },
+        {
+          "id": "denial-prediction-010",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Management Review — Management Review",
+          "scoringMode": "Local rules",
+          "riskThreshold": 83.0,
+          "payer": "North Valley Health Plan — Management Review — Management Review",
+          "reviewer": "Avery Lewis — Management Review — Management Review"
+        },
+        {
+          "id": "denial-prediction-011",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Exception Follow-up — Exception Follow-up",
+          "scoringMode": "Manual assessment",
+          "riskThreshold": 85.0,
+          "payer": "North Valley Health Plan — Exception Follow-up — Exception Follow-up",
+          "reviewer": "Avery Lewis — Exception Follow-up — Exception Follow-up"
+        },
+        {
+          "id": "denial-prediction-012",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Evidence Package — Evidence Package",
+          "scoringMode": "Configured AI provider",
+          "riskThreshold": 87.0,
+          "payer": "North Valley Health Plan — Evidence Package — Evidence Package",
+          "reviewer": "Avery Lewis — Evidence Package — Evidence Package"
+        },
+        {
+          "id": "denial-prediction-013",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Planning Cycle — Planning Cycle",
+          "scoringMode": "Local rules",
+          "riskThreshold": 89.0,
+          "payer": "North Valley Health Plan — Planning Cycle — Planning Cycle",
+          "reviewer": "Avery Lewis — Planning Cycle — Planning Cycle"
+        },
+        {
+          "id": "denial-prediction-014",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Performance Review — Performance Review",
+          "scoringMode": "Manual assessment",
+          "riskThreshold": 91.0,
+          "payer": "North Valley Health Plan — Performance Review — Performance Review",
+          "reviewer": "Avery Lewis — Performance Review — Performance Review"
+        },
+        {
+          "id": "denial-prediction-015",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Final Verification — Final Verification",
+          "scoringMode": "Configured AI provider",
+          "riskThreshold": 93.0,
+          "payer": "North Valley Health Plan — Final Verification — Final Verification",
+          "reviewer": "Avery Lewis — Final Verification — Final Verification"
+        }
+      ]
     },
     {
-      "id":"coding-review","title":"Clinical Coding Review","description":"Check CPT/ICD combinations, modifiers, duplicate charges, documentation gaps, and medical-necessity warnings.",
-      "fields":[{"key":"claimRef","label":"Claim Reference","type":"text","required":true},{"key":"cptCodes","label":"CPT Codes","type":"textarea","required":true},{"key":"icdCodes","label":"ICD Codes","type":"textarea","required":true},{"key":"reviewMode","label":"Review Mode","type":"select","required":true,"options":["Local edits","Manual coding review","Configured rules provider"]},{"key":"coder","label":"Assigned Coder","type":"text","required":true}],
-      "states":["queued","checking","findings-ready","coder-review","corrected","approved"],"transitions":[{"id":"check","label":"Run Coding Checks","from":["queued"],"to":"checking"},{"id":"findings","label":"Save Findings","from":["checking"],"to":"findings-ready"},{"id":"review","label":"Assign Coder Review","from":["findings-ready"],"to":"coder-review"},{"id":"correct","label":"Record Correction","from":["coder-review"],"to":"corrected"},{"id":"approve","label":"Approve Coding","from":["coder-review","corrected"],"to":"approved"}],
-      "seeds":[{"id":"coding-review-1001","state":"queued","claimRef":"HCFA-2026-9011","cptCodes":"99213, 36415","icdCodes":"I10","reviewMode":"Local edits","coder":"Morgan Price"}]
+      "id": "coding-review",
+      "title": "Clinical Coding Review",
+      "description": "Check CPT/ICD combinations, modifiers, duplicate charges, documentation gaps, and medical-necessity warnings.",
+      "fields": [
+        {
+          "key": "claimRef",
+          "label": "Claim Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "cptCodes",
+          "label": "CPT Codes",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "icdCodes",
+          "label": "ICD Codes",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "reviewMode",
+          "label": "Review Mode",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local edits",
+            "Manual coding review",
+            "Configured rules provider"
+          ]
+        },
+        {
+          "key": "coder",
+          "label": "Assigned Coder",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "states": [
+        "queued",
+        "checking",
+        "findings-ready",
+        "coder-review",
+        "corrected",
+        "approved"
+      ],
+      "transitions": [
+        {
+          "id": "check",
+          "label": "Run Coding Checks",
+          "from": [
+            "queued"
+          ],
+          "to": "checking"
+        },
+        {
+          "id": "findings",
+          "label": "Save Findings",
+          "from": [
+            "checking"
+          ],
+          "to": "findings-ready"
+        },
+        {
+          "id": "review",
+          "label": "Assign Coder Review",
+          "from": [
+            "findings-ready"
+          ],
+          "to": "coder-review"
+        },
+        {
+          "id": "correct",
+          "label": "Record Correction",
+          "from": [
+            "coder-review"
+          ],
+          "to": "corrected"
+        },
+        {
+          "id": "approve",
+          "label": "Approve Coding",
+          "from": [
+            "coder-review",
+            "corrected"
+          ],
+          "to": "approved"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "coding-review-001",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — North Region — North Region",
+          "cptCodes": "HIPAA-TRAI-0001",
+          "icdCodes": "HIPAA-TRAI-0001",
+          "reviewMode": "Local edits",
+          "coder": "HIPAA-TRAI-0001"
+        },
+        {
+          "id": "coding-review-002",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Enterprise Account — Enterprise Account",
+          "cptCodes": "HIPAA-TRAI-0002",
+          "icdCodes": "HIPAA-TRAI-0002",
+          "reviewMode": "Manual coding review",
+          "coder": "HIPAA-TRAI-0002"
+        },
+        {
+          "id": "coding-review-003",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Quarterly Cycle — Quarterly Cycle",
+          "cptCodes": "HIPAA-TRAI-0003",
+          "icdCodes": "HIPAA-TRAI-0003",
+          "reviewMode": "Configured rules provider",
+          "coder": "HIPAA-TRAI-0003"
+        },
+        {
+          "id": "coding-review-004",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Priority Queue — Priority Queue",
+          "cptCodes": "HIPAA-TRAI-0004",
+          "icdCodes": "HIPAA-TRAI-0004",
+          "reviewMode": "Local edits",
+          "coder": "HIPAA-TRAI-0004"
+        },
+        {
+          "id": "coding-review-005",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Operations Review — Operations Review",
+          "cptCodes": "HIPAA-TRAI-0005",
+          "icdCodes": "HIPAA-TRAI-0005",
+          "reviewMode": "Manual coding review",
+          "coder": "HIPAA-TRAI-0005"
+        },
+        {
+          "id": "coding-review-006",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Customer Request — Customer Request",
+          "cptCodes": "HIPAA-TRAI-0006",
+          "icdCodes": "HIPAA-TRAI-0006",
+          "reviewMode": "Configured rules provider",
+          "coder": "HIPAA-TRAI-0006"
+        },
+        {
+          "id": "coding-review-007",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Compliance Check — Compliance Check",
+          "cptCodes": "HIPAA-TRAI-0007",
+          "icdCodes": "HIPAA-TRAI-0007",
+          "reviewMode": "Local edits",
+          "coder": "HIPAA-TRAI-0007"
+        },
+        {
+          "id": "coding-review-008",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Service Window — Service Window",
+          "cptCodes": "HIPAA-TRAI-0008",
+          "icdCodes": "HIPAA-TRAI-0008",
+          "reviewMode": "Manual coding review",
+          "coder": "HIPAA-TRAI-0008"
+        },
+        {
+          "id": "coding-review-009",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Quality Sample — Quality Sample",
+          "cptCodes": "HIPAA-TRAI-0009",
+          "icdCodes": "HIPAA-TRAI-0009",
+          "reviewMode": "Configured rules provider",
+          "coder": "HIPAA-TRAI-0009"
+        },
+        {
+          "id": "coding-review-010",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Management Review — Management Review",
+          "cptCodes": "HIPAA-TRAI-0010",
+          "icdCodes": "HIPAA-TRAI-0010",
+          "reviewMode": "Local edits",
+          "coder": "HIPAA-TRAI-0010"
+        },
+        {
+          "id": "coding-review-011",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Exception Follow-up — Exception Follow-up",
+          "cptCodes": "HIPAA-TRAI-0011",
+          "icdCodes": "HIPAA-TRAI-0011",
+          "reviewMode": "Manual coding review",
+          "coder": "HIPAA-TRAI-0011"
+        },
+        {
+          "id": "coding-review-012",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Evidence Package — Evidence Package",
+          "cptCodes": "HIPAA-TRAI-0012",
+          "icdCodes": "HIPAA-TRAI-0012",
+          "reviewMode": "Configured rules provider",
+          "coder": "HIPAA-TRAI-0012"
+        },
+        {
+          "id": "coding-review-013",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Planning Cycle — Planning Cycle",
+          "cptCodes": "HIPAA-TRAI-0013",
+          "icdCodes": "HIPAA-TRAI-0013",
+          "reviewMode": "Local edits",
+          "coder": "HIPAA-TRAI-0013"
+        },
+        {
+          "id": "coding-review-014",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Performance Review — Performance Review",
+          "cptCodes": "HIPAA-TRAI-0014",
+          "icdCodes": "HIPAA-TRAI-0014",
+          "reviewMode": "Manual coding review",
+          "coder": "HIPAA-TRAI-0014"
+        },
+        {
+          "id": "coding-review-015",
+          "state": "queued",
+          "claimRef": "HCFA-2026-9011 — Final Verification — Final Verification",
+          "cptCodes": "HIPAA-TRAI-0015",
+          "icdCodes": "HIPAA-TRAI-0015",
+          "reviewMode": "Configured rules provider",
+          "coder": "HIPAA-TRAI-0015"
+        }
+      ]
     },
     {
-      "id":"payer-rules","title":"Payer Rules Management","description":"Version payer-specific prior-authorization, timely-filing, policy, and exception rules before applying them.",
-      "fields":[{"key":"payer","label":"Payer","type":"text","required":true},{"key":"ruleType","label":"Rule Type","type":"select","required":true,"options":["Prior authorization","Timely filing","Medical policy","Billing edit"]},{"key":"ruleText","label":"Rule","type":"textarea","required":true},{"key":"effectiveDate","label":"Effective Date","type":"date","required":true},{"key":"sourceStatus","label":"Source Status","type":"select","required":true,"options":["Locally verified","Pending verification","Configured payer feed"]}],
-      "states":["draft","validation","active","exception","retired"],"transitions":[{"id":"validate","label":"Validate Rule","from":["draft","exception"],"to":"validation"},{"id":"activate","label":"Activate Rule","from":["validation"],"to":"active"},{"id":"exception","label":"Record Exception","from":["validation","active"],"to":"exception"},{"id":"retire","label":"Retire Rule","from":["active"],"to":"retired"}],
-      "seeds":[{"id":"payer-rule-1001","state":"draft","payer":"North Valley Health Plan","ruleType":"Timely filing","ruleText":"Test record: professional claims require filing within the locally maintained plan window.","effectiveDate":"2026-07-01","sourceStatus":"Pending verification"}]
+      "id": "payer-rules",
+      "title": "Payer Rules Management",
+      "description": "Version payer-specific prior-authorization, timely-filing, policy, and exception rules before applying them.",
+      "fields": [
+        {
+          "key": "payer",
+          "label": "Payer",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "ruleType",
+          "label": "Rule Type",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Prior authorization",
+            "Timely filing",
+            "Medical policy",
+            "Billing edit"
+          ]
+        },
+        {
+          "key": "ruleText",
+          "label": "Rule",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "effectiveDate",
+          "label": "Effective Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "sourceStatus",
+          "label": "Source Status",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Locally verified",
+            "Pending verification",
+            "Configured payer feed"
+          ]
+        }
+      ],
+      "states": [
+        "draft",
+        "validation",
+        "active",
+        "exception",
+        "retired"
+      ],
+      "transitions": [
+        {
+          "id": "validate",
+          "label": "Validate Rule",
+          "from": [
+            "draft",
+            "exception"
+          ],
+          "to": "validation"
+        },
+        {
+          "id": "activate",
+          "label": "Activate Rule",
+          "from": [
+            "validation"
+          ],
+          "to": "active"
+        },
+        {
+          "id": "exception",
+          "label": "Record Exception",
+          "from": [
+            "validation",
+            "active"
+          ],
+          "to": "exception"
+        },
+        {
+          "id": "retire",
+          "label": "Retire Rule",
+          "from": [
+            "active"
+          ],
+          "to": "retired"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "payer-rules-001",
+          "state": "draft",
+          "payer": "North Valley Health Plan — North Region — North Region",
+          "ruleType": "Prior authorization",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — North Region — North Region",
+          "effectiveDate": "2026-07-01",
+          "sourceStatus": "Locally verified"
+        },
+        {
+          "id": "payer-rules-002",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Enterprise Account — Enterprise Account",
+          "ruleType": "Timely filing",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Enterprise Account — Enterprise Account",
+          "effectiveDate": "2026-07-03",
+          "sourceStatus": "Pending verification"
+        },
+        {
+          "id": "payer-rules-003",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Quarterly Cycle — Quarterly Cycle",
+          "ruleType": "Medical policy",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Quarterly Cycle — Quarterly Cycle",
+          "effectiveDate": "2026-07-05",
+          "sourceStatus": "Configured payer feed"
+        },
+        {
+          "id": "payer-rules-004",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Priority Queue — Priority Queue",
+          "ruleType": "Billing edit",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Priority Queue — Priority Queue",
+          "effectiveDate": "2026-07-07",
+          "sourceStatus": "Locally verified"
+        },
+        {
+          "id": "payer-rules-005",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Operations Review — Operations Review",
+          "ruleType": "Prior authorization",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Operations Review — Operations Review",
+          "effectiveDate": "2026-07-09",
+          "sourceStatus": "Pending verification"
+        },
+        {
+          "id": "payer-rules-006",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Customer Request — Customer Request",
+          "ruleType": "Timely filing",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Customer Request — Customer Request",
+          "effectiveDate": "2026-07-11",
+          "sourceStatus": "Configured payer feed"
+        },
+        {
+          "id": "payer-rules-007",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Compliance Check — Compliance Check",
+          "ruleType": "Medical policy",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Compliance Check — Compliance Check",
+          "effectiveDate": "2026-07-13",
+          "sourceStatus": "Locally verified"
+        },
+        {
+          "id": "payer-rules-008",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Service Window — Service Window",
+          "ruleType": "Billing edit",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Service Window — Service Window",
+          "effectiveDate": "2026-07-15",
+          "sourceStatus": "Pending verification"
+        },
+        {
+          "id": "payer-rules-009",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Quality Sample — Quality Sample",
+          "ruleType": "Prior authorization",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Quality Sample — Quality Sample",
+          "effectiveDate": "2026-07-17",
+          "sourceStatus": "Configured payer feed"
+        },
+        {
+          "id": "payer-rules-010",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Management Review — Management Review",
+          "ruleType": "Timely filing",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Management Review — Management Review",
+          "effectiveDate": "2026-07-19",
+          "sourceStatus": "Locally verified"
+        },
+        {
+          "id": "payer-rules-011",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Exception Follow-up — Exception Follow-up",
+          "ruleType": "Medical policy",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Exception Follow-up — Exception Follow-up",
+          "effectiveDate": "2026-07-21",
+          "sourceStatus": "Pending verification"
+        },
+        {
+          "id": "payer-rules-012",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Evidence Package — Evidence Package",
+          "ruleType": "Billing edit",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Evidence Package — Evidence Package",
+          "effectiveDate": "2026-07-23",
+          "sourceStatus": "Configured payer feed"
+        },
+        {
+          "id": "payer-rules-013",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Planning Cycle — Planning Cycle",
+          "ruleType": "Prior authorization",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Planning Cycle — Planning Cycle",
+          "effectiveDate": "2026-07-25",
+          "sourceStatus": "Locally verified"
+        },
+        {
+          "id": "payer-rules-014",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Performance Review — Performance Review",
+          "ruleType": "Timely filing",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Performance Review — Performance Review",
+          "effectiveDate": "2026-07-27",
+          "sourceStatus": "Pending verification"
+        },
+        {
+          "id": "payer-rules-015",
+          "state": "draft",
+          "payer": "North Valley Health Plan — Final Verification — Final Verification",
+          "ruleType": "Medical policy",
+          "ruleText": "Test record: professional claims require filing within the locally maintained plan window. — Final Verification — Final Verification",
+          "effectiveDate": "2026-07-29",
+          "sourceStatus": "Configured payer feed"
+        }
+      ]
     },
     {
-      "id":"ar-work-queue","title":"Accounts Receivable Work Queue","description":"Prioritize unpaid claims by balance, age, payer, denial risk, deadline, and documented next action.",
-      "fields":[{"key":"claimRef","label":"Claim Reference","type":"text","required":true},{"key":"balance","label":"Outstanding Balance","type":"number","required":true},{"key":"ageDays","label":"Age in Days","type":"number","required":true},{"key":"nextAction","label":"Next Action","type":"select","required":true,"options":["Check status","Correct claim","Appeal denial","Contact payer","Post payment"]},{"key":"owner","label":"Queue Owner","type":"text","required":true}],
-      "states":["queued","assigned","in-progress","waiting","resolved","escalated"],"transitions":[{"id":"assign","label":"Assign Item","from":["queued"],"to":"assigned"},{"id":"start","label":"Start Work","from":["assigned","waiting"],"to":"in-progress"},{"id":"wait","label":"Wait for Response","from":["in-progress"],"to":"waiting"},{"id":"resolve","label":"Resolve Item","from":["in-progress","waiting"],"to":"resolved"},{"id":"escalate","label":"Escalate Item","from":["assigned","in-progress","waiting"],"to":"escalated"}],
-      "seeds":[{"id":"ar-item-1001","state":"queued","claimRef":"HCFA-2026-8804","balance":1840,"ageDays":47,"nextAction":"Check status","owner":"Revenue Cycle Team A"}]
+      "id": "ar-work-queue",
+      "title": "Accounts Receivable Work Queue",
+      "description": "Prioritize unpaid claims by balance, age, payer, denial risk, deadline, and documented next action.",
+      "fields": [
+        {
+          "key": "claimRef",
+          "label": "Claim Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "balance",
+          "label": "Outstanding Balance",
+          "type": "number",
+          "required": true
+        },
+        {
+          "key": "ageDays",
+          "label": "Age in Days",
+          "type": "number",
+          "required": true
+        },
+        {
+          "key": "nextAction",
+          "label": "Next Action",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Check status",
+            "Correct claim",
+            "Appeal denial",
+            "Contact payer",
+            "Post payment"
+          ]
+        },
+        {
+          "key": "owner",
+          "label": "Queue Owner",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "states": [
+        "queued",
+        "assigned",
+        "in-progress",
+        "waiting",
+        "resolved",
+        "escalated"
+      ],
+      "transitions": [
+        {
+          "id": "assign",
+          "label": "Assign Item",
+          "from": [
+            "queued"
+          ],
+          "to": "assigned"
+        },
+        {
+          "id": "start",
+          "label": "Start Work",
+          "from": [
+            "assigned",
+            "waiting"
+          ],
+          "to": "in-progress"
+        },
+        {
+          "id": "wait",
+          "label": "Wait for Response",
+          "from": [
+            "in-progress"
+          ],
+          "to": "waiting"
+        },
+        {
+          "id": "resolve",
+          "label": "Resolve Item",
+          "from": [
+            "in-progress",
+            "waiting"
+          ],
+          "to": "resolved"
+        },
+        {
+          "id": "escalate",
+          "label": "Escalate Item",
+          "from": [
+            "assigned",
+            "in-progress",
+            "waiting"
+          ],
+          "to": "escalated"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "ar-work-queue-001",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — North Region — North Region",
+          "balance": 1840.0,
+          "ageDays": 47.0,
+          "nextAction": "Check status",
+          "owner": "Avery Morgan"
+        },
+        {
+          "id": "ar-work-queue-002",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Enterprise Account — Enterprise Account",
+          "balance": 1842.0,
+          "ageDays": 49.0,
+          "nextAction": "Correct claim",
+          "owner": "Jordan Lee"
+        },
+        {
+          "id": "ar-work-queue-003",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Quarterly Cycle — Quarterly Cycle",
+          "balance": 1844.0,
+          "ageDays": 51.0,
+          "nextAction": "Appeal denial",
+          "owner": "Taylor Brooks"
+        },
+        {
+          "id": "ar-work-queue-004",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Priority Queue — Priority Queue",
+          "balance": 1846.0,
+          "ageDays": 53.0,
+          "nextAction": "Contact payer",
+          "owner": "Morgan Chen"
+        },
+        {
+          "id": "ar-work-queue-005",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Operations Review — Operations Review",
+          "balance": 1848.0,
+          "ageDays": 55.0,
+          "nextAction": "Post payment",
+          "owner": "Riley Patel"
+        },
+        {
+          "id": "ar-work-queue-006",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Customer Request — Customer Request",
+          "balance": 1850.0,
+          "ageDays": 57.0,
+          "nextAction": "Check status",
+          "owner": "Casey Nguyen"
+        },
+        {
+          "id": "ar-work-queue-007",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Compliance Check — Compliance Check",
+          "balance": 1852.0,
+          "ageDays": 59.0,
+          "nextAction": "Correct claim",
+          "owner": "Cameron Diaz"
+        },
+        {
+          "id": "ar-work-queue-008",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Service Window — Service Window",
+          "balance": 1854.0,
+          "ageDays": 61.0,
+          "nextAction": "Appeal denial",
+          "owner": "Drew Wilson"
+        },
+        {
+          "id": "ar-work-queue-009",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Quality Sample — Quality Sample",
+          "balance": 1856.0,
+          "ageDays": 63.0,
+          "nextAction": "Contact payer",
+          "owner": "Emerson Clark"
+        },
+        {
+          "id": "ar-work-queue-010",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Management Review — Management Review",
+          "balance": 1858.0,
+          "ageDays": 65.0,
+          "nextAction": "Post payment",
+          "owner": "Hayden Kim"
+        },
+        {
+          "id": "ar-work-queue-011",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Exception Follow-up — Exception Follow-up",
+          "balance": 1860.0,
+          "ageDays": 67.0,
+          "nextAction": "Check status",
+          "owner": "Jamie Rivera"
+        },
+        {
+          "id": "ar-work-queue-012",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Evidence Package — Evidence Package",
+          "balance": 1862.0,
+          "ageDays": 69.0,
+          "nextAction": "Correct claim",
+          "owner": "Kai Thompson"
+        },
+        {
+          "id": "ar-work-queue-013",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Planning Cycle — Planning Cycle",
+          "balance": 1864.0,
+          "ageDays": 71.0,
+          "nextAction": "Appeal denial",
+          "owner": "Logan Shah"
+        },
+        {
+          "id": "ar-work-queue-014",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Performance Review — Performance Review",
+          "balance": 1866.0,
+          "ageDays": 73.0,
+          "nextAction": "Contact payer",
+          "owner": "Parker Evans"
+        },
+        {
+          "id": "ar-work-queue-015",
+          "state": "queued",
+          "claimRef": "HCFA-2026-8804 — Final Verification — Final Verification",
+          "balance": 1868.0,
+          "ageDays": 75.0,
+          "nextAction": "Post payment",
+          "owner": "Quinn Murphy"
+        }
+      ]
     },
     {
-      "id":"appeal-automation","title":"Denial Appeal Workflow","description":"Draft an appeal, attach evidence, obtain approval, and track manual or configured submission without claiming transmission.",
-      "fields":[{"key":"claimRef","label":"Denied Claim","type":"text","required":true},{"key":"denialReason","label":"Denial Reason","type":"textarea","required":true},{"key":"appealDeadline","label":"Appeal Deadline","type":"date","required":true},{"key":"draftMode","label":"Draft Mode","type":"select","required":true,"options":["Local template","Manual draft","Configured AI provider"]},{"key":"submissionChannel","label":"Submission Channel","type":"select","required":true,"options":["Local export","Manual payer portal","Configured integration"]}],
-      "states":["draft","evidence-review","approval","ready","submitted","acknowledged"],"transitions":[{"id":"review","label":"Review Evidence","from":["draft"],"to":"evidence-review"},{"id":"approve","label":"Request Approval","from":["evidence-review"],"to":"approval"},{"id":"ready","label":"Approve Appeal","from":["approval"],"to":"ready"},{"id":"submit","label":"Record Submission","from":["ready"],"to":"submitted"},{"id":"acknowledge","label":"Record Acknowledgement","from":["submitted"],"to":"acknowledged"}],
-      "seeds":[{"id":"appeal-1001","state":"draft","claimRef":"HCFA-2026-8804","denialReason":"Medical-necessity documentation not included in original packet.","appealDeadline":"2026-08-12","draftMode":"Local template","submissionChannel":"Local export"}]
+      "id": "appeal-automation",
+      "title": "Denial Appeal Workflow",
+      "description": "Draft an appeal, attach evidence, obtain approval, and track manual or configured submission without claiming transmission.",
+      "fields": [
+        {
+          "key": "claimRef",
+          "label": "Denied Claim",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "denialReason",
+          "label": "Denial Reason",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "appealDeadline",
+          "label": "Appeal Deadline",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "draftMode",
+          "label": "Draft Mode",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local template",
+            "Manual draft",
+            "Configured AI provider"
+          ]
+        },
+        {
+          "key": "submissionChannel",
+          "label": "Submission Channel",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local export",
+            "Manual payer portal",
+            "Configured integration"
+          ]
+        }
+      ],
+      "states": [
+        "draft",
+        "evidence-review",
+        "approval",
+        "ready",
+        "submitted",
+        "acknowledged"
+      ],
+      "transitions": [
+        {
+          "id": "review",
+          "label": "Review Evidence",
+          "from": [
+            "draft"
+          ],
+          "to": "evidence-review"
+        },
+        {
+          "id": "approve",
+          "label": "Request Approval",
+          "from": [
+            "evidence-review"
+          ],
+          "to": "approval"
+        },
+        {
+          "id": "ready",
+          "label": "Approve Appeal",
+          "from": [
+            "approval"
+          ],
+          "to": "ready"
+        },
+        {
+          "id": "submit",
+          "label": "Record Submission",
+          "from": [
+            "ready"
+          ],
+          "to": "submitted"
+        },
+        {
+          "id": "acknowledge",
+          "label": "Record Acknowledgement",
+          "from": [
+            "submitted"
+          ],
+          "to": "acknowledged"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "appeal-automation-001",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — North Region — North Region",
+          "denialReason": "Medical-necessity documentation not included in original packet. — North Region — North Region",
+          "appealDeadline": "2026-08-12",
+          "draftMode": "Local template",
+          "submissionChannel": "Local export"
+        },
+        {
+          "id": "appeal-automation-002",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Enterprise Account — Enterprise Account",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Enterprise Account — Enterprise Account",
+          "appealDeadline": "2026-08-14",
+          "draftMode": "Manual draft",
+          "submissionChannel": "Manual payer portal"
+        },
+        {
+          "id": "appeal-automation-003",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Quarterly Cycle — Quarterly Cycle",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Quarterly Cycle — Quarterly Cycle",
+          "appealDeadline": "2026-08-16",
+          "draftMode": "Configured AI provider",
+          "submissionChannel": "Configured integration"
+        },
+        {
+          "id": "appeal-automation-004",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Priority Queue — Priority Queue",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Priority Queue — Priority Queue",
+          "appealDeadline": "2026-08-18",
+          "draftMode": "Local template",
+          "submissionChannel": "Local export"
+        },
+        {
+          "id": "appeal-automation-005",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Operations Review — Operations Review",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Operations Review — Operations Review",
+          "appealDeadline": "2026-08-20",
+          "draftMode": "Manual draft",
+          "submissionChannel": "Manual payer portal"
+        },
+        {
+          "id": "appeal-automation-006",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Customer Request — Customer Request",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Customer Request — Customer Request",
+          "appealDeadline": "2026-08-22",
+          "draftMode": "Configured AI provider",
+          "submissionChannel": "Configured integration"
+        },
+        {
+          "id": "appeal-automation-007",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Compliance Check — Compliance Check",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Compliance Check — Compliance Check",
+          "appealDeadline": "2026-08-24",
+          "draftMode": "Local template",
+          "submissionChannel": "Local export"
+        },
+        {
+          "id": "appeal-automation-008",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Service Window — Service Window",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Service Window — Service Window",
+          "appealDeadline": "2026-08-26",
+          "draftMode": "Manual draft",
+          "submissionChannel": "Manual payer portal"
+        },
+        {
+          "id": "appeal-automation-009",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Quality Sample — Quality Sample",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Quality Sample — Quality Sample",
+          "appealDeadline": "2026-08-28",
+          "draftMode": "Configured AI provider",
+          "submissionChannel": "Configured integration"
+        },
+        {
+          "id": "appeal-automation-010",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Management Review — Management Review",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Management Review — Management Review",
+          "appealDeadline": "2026-08-30",
+          "draftMode": "Local template",
+          "submissionChannel": "Local export"
+        },
+        {
+          "id": "appeal-automation-011",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Exception Follow-up — Exception Follow-up",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Exception Follow-up — Exception Follow-up",
+          "appealDeadline": "2026-09-01",
+          "draftMode": "Manual draft",
+          "submissionChannel": "Manual payer portal"
+        },
+        {
+          "id": "appeal-automation-012",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Evidence Package — Evidence Package",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Evidence Package — Evidence Package",
+          "appealDeadline": "2026-09-03",
+          "draftMode": "Configured AI provider",
+          "submissionChannel": "Configured integration"
+        },
+        {
+          "id": "appeal-automation-013",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Planning Cycle — Planning Cycle",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Planning Cycle — Planning Cycle",
+          "appealDeadline": "2026-09-05",
+          "draftMode": "Local template",
+          "submissionChannel": "Local export"
+        },
+        {
+          "id": "appeal-automation-014",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Performance Review — Performance Review",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Performance Review — Performance Review",
+          "appealDeadline": "2026-09-07",
+          "draftMode": "Manual draft",
+          "submissionChannel": "Manual payer portal"
+        },
+        {
+          "id": "appeal-automation-015",
+          "state": "draft",
+          "claimRef": "HCFA-2026-8804 — Final Verification — Final Verification",
+          "denialReason": "Medical-necessity documentation not included in original packet. — Final Verification — Final Verification",
+          "appealDeadline": "2026-09-09",
+          "draftMode": "Configured AI provider",
+          "submissionChannel": "Configured integration"
+        }
+      ]
     },
     {
-      "id":"payment-reconciliation","title":"Payment Reconciliation","description":"Import local ERA/EOB records, match claims, identify payment variances, and require resolution.",
-      "fields":[{"key":"batchRef","label":"Payment Batch","type":"text","required":true},{"key":"source","label":"Payment Source","type":"select","required":true,"options":["Local ERA file","Manual EOB","Configured clearinghouse"]},{"key":"paymentAmount","label":"Payment Amount","type":"number","required":true},{"key":"payer","label":"Payer","type":"text","required":true},{"key":"postingDate","label":"Posting Date","type":"date","required":true}],
-      "states":["imported","matching","variance-review","matched","posted","failed"],"transitions":[{"id":"match","label":"Match Claims","from":["imported","failed"],"to":"matching"},{"id":"variance","label":"Review Variances","from":["matching"],"to":"variance-review"},{"id":"matched","label":"Approve Matches","from":["matching","variance-review"],"to":"matched"},{"id":"post","label":"Post Locally","from":["matched"],"to":"posted"},{"id":"fail","label":"Record Failure","from":["matching"],"to":"failed"}],
-      "seeds":[{"id":"recon-batch-1001","state":"imported","batchRef":"ERA-2026-0713-A","source":"Local ERA file","paymentAmount":24680,"payer":"North Valley Health Plan","postingDate":"2026-07-13"}]
+      "id": "payment-reconciliation",
+      "title": "Payment Reconciliation",
+      "description": "Import local ERA/EOB records, match claims, identify payment variances, and require resolution.",
+      "fields": [
+        {
+          "key": "batchRef",
+          "label": "Payment Batch",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "source",
+          "label": "Payment Source",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local ERA file",
+            "Manual EOB",
+            "Configured clearinghouse"
+          ]
+        },
+        {
+          "key": "paymentAmount",
+          "label": "Payment Amount",
+          "type": "number",
+          "required": true
+        },
+        {
+          "key": "payer",
+          "label": "Payer",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "postingDate",
+          "label": "Posting Date",
+          "type": "date",
+          "required": true
+        }
+      ],
+      "states": [
+        "imported",
+        "matching",
+        "variance-review",
+        "matched",
+        "posted",
+        "failed"
+      ],
+      "transitions": [
+        {
+          "id": "match",
+          "label": "Match Claims",
+          "from": [
+            "imported",
+            "failed"
+          ],
+          "to": "matching"
+        },
+        {
+          "id": "variance",
+          "label": "Review Variances",
+          "from": [
+            "matching"
+          ],
+          "to": "variance-review"
+        },
+        {
+          "id": "matched",
+          "label": "Approve Matches",
+          "from": [
+            "matching",
+            "variance-review"
+          ],
+          "to": "matched"
+        },
+        {
+          "id": "post",
+          "label": "Post Locally",
+          "from": [
+            "matched"
+          ],
+          "to": "posted"
+        },
+        {
+          "id": "fail",
+          "label": "Record Failure",
+          "from": [
+            "matching"
+          ],
+          "to": "failed"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "payment-reconciliation-001",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — North Region — North Region",
+          "source": "Local ERA file",
+          "paymentAmount": 24680.0,
+          "payer": "North Valley Health Plan — North Region — North Region",
+          "postingDate": "2026-07-13"
+        },
+        {
+          "id": "payment-reconciliation-002",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Enterprise Account — Enterprise Account",
+          "source": "Manual EOB",
+          "paymentAmount": 24682.0,
+          "payer": "North Valley Health Plan — Enterprise Account — Enterprise Account",
+          "postingDate": "2026-07-15"
+        },
+        {
+          "id": "payment-reconciliation-003",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Quarterly Cycle — Quarterly Cycle",
+          "source": "Configured clearinghouse",
+          "paymentAmount": 24684.0,
+          "payer": "North Valley Health Plan — Quarterly Cycle — Quarterly Cycle",
+          "postingDate": "2026-07-17"
+        },
+        {
+          "id": "payment-reconciliation-004",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Priority Queue — Priority Queue",
+          "source": "Local ERA file",
+          "paymentAmount": 24686.0,
+          "payer": "North Valley Health Plan — Priority Queue — Priority Queue",
+          "postingDate": "2026-07-19"
+        },
+        {
+          "id": "payment-reconciliation-005",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Operations Review — Operations Review",
+          "source": "Manual EOB",
+          "paymentAmount": 24688.0,
+          "payer": "North Valley Health Plan — Operations Review — Operations Review",
+          "postingDate": "2026-07-21"
+        },
+        {
+          "id": "payment-reconciliation-006",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Customer Request — Customer Request",
+          "source": "Configured clearinghouse",
+          "paymentAmount": 24690.0,
+          "payer": "North Valley Health Plan — Customer Request — Customer Request",
+          "postingDate": "2026-07-23"
+        },
+        {
+          "id": "payment-reconciliation-007",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Compliance Check — Compliance Check",
+          "source": "Local ERA file",
+          "paymentAmount": 24692.0,
+          "payer": "North Valley Health Plan — Compliance Check — Compliance Check",
+          "postingDate": "2026-07-25"
+        },
+        {
+          "id": "payment-reconciliation-008",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Service Window — Service Window",
+          "source": "Manual EOB",
+          "paymentAmount": 24694.0,
+          "payer": "North Valley Health Plan — Service Window — Service Window",
+          "postingDate": "2026-07-27"
+        },
+        {
+          "id": "payment-reconciliation-009",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Quality Sample — Quality Sample",
+          "source": "Configured clearinghouse",
+          "paymentAmount": 24696.0,
+          "payer": "North Valley Health Plan — Quality Sample — Quality Sample",
+          "postingDate": "2026-07-29"
+        },
+        {
+          "id": "payment-reconciliation-010",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Management Review — Management Review",
+          "source": "Local ERA file",
+          "paymentAmount": 24698.0,
+          "payer": "North Valley Health Plan — Management Review — Management Review",
+          "postingDate": "2026-07-31"
+        },
+        {
+          "id": "payment-reconciliation-011",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Exception Follow-up — Exception Follow-up",
+          "source": "Manual EOB",
+          "paymentAmount": 24700.0,
+          "payer": "North Valley Health Plan — Exception Follow-up — Exception Follow-up",
+          "postingDate": "2026-08-02"
+        },
+        {
+          "id": "payment-reconciliation-012",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Evidence Package — Evidence Package",
+          "source": "Configured clearinghouse",
+          "paymentAmount": 24702.0,
+          "payer": "North Valley Health Plan — Evidence Package — Evidence Package",
+          "postingDate": "2026-08-04"
+        },
+        {
+          "id": "payment-reconciliation-013",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Planning Cycle — Planning Cycle",
+          "source": "Local ERA file",
+          "paymentAmount": 24704.0,
+          "payer": "North Valley Health Plan — Planning Cycle — Planning Cycle",
+          "postingDate": "2026-08-06"
+        },
+        {
+          "id": "payment-reconciliation-014",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Performance Review — Performance Review",
+          "source": "Manual EOB",
+          "paymentAmount": 24706.0,
+          "payer": "North Valley Health Plan — Performance Review — Performance Review",
+          "postingDate": "2026-08-08"
+        },
+        {
+          "id": "payment-reconciliation-015",
+          "state": "imported",
+          "batchRef": "ERA-2026-0713-A — Final Verification — Final Verification",
+          "source": "Configured clearinghouse",
+          "paymentAmount": 24708.0,
+          "payer": "North Valley Health Plan — Final Verification — Final Verification",
+          "postingDate": "2026-08-10"
+        }
+      ]
     },
     {
-      "id":"revenue-dashboard","title":"Revenue Cycle Dashboard","description":"Calculate clean-claim rate, denial rate, days in A/R, recovered revenue, payer performance, and top denial reasons.",
-      "fields":[{"key":"period","label":"Reporting Period","type":"text","required":true},{"key":"scope","label":"Dashboard Scope","type":"select","required":true,"options":["Enterprise","Facility","Provider","Payer"]},{"key":"targetCleanClaimRate","label":"Target Clean Claim Rate","type":"number","required":true},{"key":"targetArDays","label":"Target A/R Days","type":"number","required":true},{"key":"owner","label":"Dashboard Owner","type":"text","required":true}],
-      "states":["configured","calculating","review","published"],"transitions":[{"id":"calculate","label":"Calculate Metrics","from":["configured"],"to":"calculating"},{"id":"review","label":"Review Metrics","from":["calculating"],"to":"review"},{"id":"recalculate","label":"Recalculate","from":["review"],"to":"calculating"},{"id":"publish","label":"Publish Dashboard","from":["review"],"to":"published"}],
-      "seeds":[{"id":"revenue-dashboard-1001","state":"configured","period":"2026 Q2","scope":"Enterprise","targetCleanClaimRate":95,"targetArDays":35,"owner":"Revenue Cycle Director"}]
+      "id": "revenue-dashboard",
+      "title": "Revenue Cycle Dashboard",
+      "description": "Calculate clean-claim rate, denial rate, days in A/R, recovered revenue, payer performance, and top denial reasons.",
+      "fields": [
+        {
+          "key": "period",
+          "label": "Reporting Period",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "scope",
+          "label": "Dashboard Scope",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Enterprise",
+            "Facility",
+            "Provider",
+            "Payer"
+          ]
+        },
+        {
+          "key": "targetCleanClaimRate",
+          "label": "Target Clean Claim Rate",
+          "type": "number",
+          "required": true
+        },
+        {
+          "key": "targetArDays",
+          "label": "Target A/R Days",
+          "type": "number",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Dashboard Owner",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "states": [
+        "configured",
+        "calculating",
+        "review",
+        "published"
+      ],
+      "transitions": [
+        {
+          "id": "calculate",
+          "label": "Calculate Metrics",
+          "from": [
+            "configured"
+          ],
+          "to": "calculating"
+        },
+        {
+          "id": "review",
+          "label": "Review Metrics",
+          "from": [
+            "calculating"
+          ],
+          "to": "review"
+        },
+        {
+          "id": "recalculate",
+          "label": "Recalculate",
+          "from": [
+            "review"
+          ],
+          "to": "calculating"
+        },
+        {
+          "id": "publish",
+          "label": "Publish Dashboard",
+          "from": [
+            "review"
+          ],
+          "to": "published"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "revenue-dashboard-001",
+          "state": "configured",
+          "period": "2026 Q2 — North Region — North Region",
+          "scope": "Enterprise",
+          "targetCleanClaimRate": 95.0,
+          "targetArDays": 35.0,
+          "owner": "Avery Morgan"
+        },
+        {
+          "id": "revenue-dashboard-002",
+          "state": "configured",
+          "period": "2026 Q2 — Enterprise Account — Enterprise Account",
+          "scope": "Facility",
+          "targetCleanClaimRate": 97.0,
+          "targetArDays": 37.0,
+          "owner": "Jordan Lee"
+        },
+        {
+          "id": "revenue-dashboard-003",
+          "state": "configured",
+          "period": "2026 Q2 — Quarterly Cycle — Quarterly Cycle",
+          "scope": "Provider",
+          "targetCleanClaimRate": 99.0,
+          "targetArDays": 39.0,
+          "owner": "Taylor Brooks"
+        },
+        {
+          "id": "revenue-dashboard-004",
+          "state": "configured",
+          "period": "2026 Q2 — Priority Queue — Priority Queue",
+          "scope": "Payer",
+          "targetCleanClaimRate": 101.0,
+          "targetArDays": 41.0,
+          "owner": "Morgan Chen"
+        },
+        {
+          "id": "revenue-dashboard-005",
+          "state": "configured",
+          "period": "2026 Q2 — Operations Review — Operations Review",
+          "scope": "Enterprise",
+          "targetCleanClaimRate": 103.0,
+          "targetArDays": 43.0,
+          "owner": "Riley Patel"
+        },
+        {
+          "id": "revenue-dashboard-006",
+          "state": "configured",
+          "period": "2026 Q2 — Customer Request — Customer Request",
+          "scope": "Facility",
+          "targetCleanClaimRate": 105.0,
+          "targetArDays": 45.0,
+          "owner": "Casey Nguyen"
+        },
+        {
+          "id": "revenue-dashboard-007",
+          "state": "configured",
+          "period": "2026 Q2 — Compliance Check — Compliance Check",
+          "scope": "Provider",
+          "targetCleanClaimRate": 107.0,
+          "targetArDays": 47.0,
+          "owner": "Cameron Diaz"
+        },
+        {
+          "id": "revenue-dashboard-008",
+          "state": "configured",
+          "period": "2026 Q2 — Service Window — Service Window",
+          "scope": "Payer",
+          "targetCleanClaimRate": 109.0,
+          "targetArDays": 49.0,
+          "owner": "Drew Wilson"
+        },
+        {
+          "id": "revenue-dashboard-009",
+          "state": "configured",
+          "period": "2026 Q2 — Quality Sample — Quality Sample",
+          "scope": "Enterprise",
+          "targetCleanClaimRate": 111.0,
+          "targetArDays": 51.0,
+          "owner": "Emerson Clark"
+        },
+        {
+          "id": "revenue-dashboard-010",
+          "state": "configured",
+          "period": "2026 Q2 — Management Review — Management Review",
+          "scope": "Facility",
+          "targetCleanClaimRate": 113.0,
+          "targetArDays": 53.0,
+          "owner": "Hayden Kim"
+        },
+        {
+          "id": "revenue-dashboard-011",
+          "state": "configured",
+          "period": "2026 Q2 — Exception Follow-up — Exception Follow-up",
+          "scope": "Provider",
+          "targetCleanClaimRate": 115.0,
+          "targetArDays": 55.0,
+          "owner": "Jamie Rivera"
+        },
+        {
+          "id": "revenue-dashboard-012",
+          "state": "configured",
+          "period": "2026 Q2 — Evidence Package — Evidence Package",
+          "scope": "Payer",
+          "targetCleanClaimRate": 117.0,
+          "targetArDays": 57.0,
+          "owner": "Kai Thompson"
+        },
+        {
+          "id": "revenue-dashboard-013",
+          "state": "configured",
+          "period": "2026 Q2 — Planning Cycle — Planning Cycle",
+          "scope": "Enterprise",
+          "targetCleanClaimRate": 119.0,
+          "targetArDays": 59.0,
+          "owner": "Logan Shah"
+        },
+        {
+          "id": "revenue-dashboard-014",
+          "state": "configured",
+          "period": "2026 Q2 — Performance Review — Performance Review",
+          "scope": "Facility",
+          "targetCleanClaimRate": 121.0,
+          "targetArDays": 61.0,
+          "owner": "Parker Evans"
+        },
+        {
+          "id": "revenue-dashboard-015",
+          "state": "configured",
+          "period": "2026 Q2 — Final Verification — Final Verification",
+          "scope": "Provider",
+          "targetCleanClaimRate": 123.0,
+          "targetArDays": 63.0,
+          "owner": "Quinn Murphy"
+        }
+      ]
     }
   ],
-  "resources":[
-    {"name":"claim_intake_batches","type":"table","workflowId":"claim-intake"},{"name":"claim_intake_items","type":"table","workflowId":"claim-intake"},{"name":"claim_documents","type":"table","workflowId":"claim-intake"},
-    {"name":"denial_risk_scores","type":"table","workflowId":"denial-prediction"},{"name":"denial_risk_factors","type":"table","workflowId":"denial-prediction"},
-    {"name":"coding_reviews","type":"table","workflowId":"coding-review"},{"name":"coding_review_findings","type":"table","workflowId":"coding-review"},
-    {"name":"payer_rules","type":"table","workflowId":"payer-rules"},{"name":"payer_rule_versions","type":"table","workflowId":"payer-rules"},{"name":"payer_rule_exceptions","type":"table","workflowId":"payer-rules"},
-    {"name":"ar_work_items","type":"table","workflowId":"ar-work-queue"},{"name":"ar_work_item_actions","type":"table","workflowId":"ar-work-queue"},
-    {"name":"appeals","type":"table","workflowId":"appeal-automation"},{"name":"appeal_documents","type":"table","workflowId":"appeal-automation"},{"name":"appeal_events","type":"table","workflowId":"appeal-automation"},
-    {"name":"payment_reconciliation_batches","type":"table","workflowId":"payment-reconciliation"},{"name":"payment_reconciliation_matches","type":"table","workflowId":"payment-reconciliation"},{"name":"payment_variances","type":"table","workflowId":"payment-reconciliation"},
-    {"name":"revenue_cycle_metrics","type":"view","workflowId":"revenue-dashboard"},{"name":"payer_performance_metrics","type":"view","workflowId":"revenue-dashboard"}
+  "resources": [
+    {
+      "name": "claim_intake_batches",
+      "type": "table",
+      "workflowId": "claim-intake"
+    },
+    {
+      "name": "claim_intake_items",
+      "type": "table",
+      "workflowId": "claim-intake"
+    },
+    {
+      "name": "claim_documents",
+      "type": "table",
+      "workflowId": "claim-intake"
+    },
+    {
+      "name": "denial_risk_scores",
+      "type": "table",
+      "workflowId": "denial-prediction"
+    },
+    {
+      "name": "denial_risk_factors",
+      "type": "table",
+      "workflowId": "denial-prediction"
+    },
+    {
+      "name": "coding_reviews",
+      "type": "table",
+      "workflowId": "coding-review"
+    },
+    {
+      "name": "coding_review_findings",
+      "type": "table",
+      "workflowId": "coding-review"
+    },
+    {
+      "name": "payer_rules",
+      "type": "table",
+      "workflowId": "payer-rules"
+    },
+    {
+      "name": "payer_rule_versions",
+      "type": "table",
+      "workflowId": "payer-rules"
+    },
+    {
+      "name": "payer_rule_exceptions",
+      "type": "table",
+      "workflowId": "payer-rules"
+    },
+    {
+      "name": "ar_work_items",
+      "type": "table",
+      "workflowId": "ar-work-queue"
+    },
+    {
+      "name": "ar_work_item_actions",
+      "type": "table",
+      "workflowId": "ar-work-queue"
+    },
+    {
+      "name": "appeals",
+      "type": "table",
+      "workflowId": "appeal-automation"
+    },
+    {
+      "name": "appeal_documents",
+      "type": "table",
+      "workflowId": "appeal-automation"
+    },
+    {
+      "name": "appeal_events",
+      "type": "table",
+      "workflowId": "appeal-automation"
+    },
+    {
+      "name": "payment_reconciliation_batches",
+      "type": "table",
+      "workflowId": "payment-reconciliation"
+    },
+    {
+      "name": "payment_reconciliation_matches",
+      "type": "table",
+      "workflowId": "payment-reconciliation"
+    },
+    {
+      "name": "payment_variances",
+      "type": "table",
+      "workflowId": "payment-reconciliation"
+    },
+    {
+      "name": "revenue_cycle_metrics",
+      "type": "view",
+      "workflowId": "revenue-dashboard"
+    },
+    {
+      "name": "payer_performance_metrics",
+      "type": "view",
+      "workflowId": "revenue-dashboard"
+    }
   ]
 }

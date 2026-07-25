@@ -1,5 +1,220 @@
 [
   {
+    "name": "About",
+    "canonicalKey": "about",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/about"
+    ],
+    "sourceProjects": [
+      "healthcare"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "healthcare",
+        "path": "src/app/(marketing)/about/page.tsx",
+        "route": "/about",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Access Control",
+    "canonicalKey": "access control",
+    "aliases": [
+      "Access Controls"
+    ],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/access-control"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor",
+      "ai-prior-authorization-operations-hub"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/pharmacy-operations-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "ai-prior-authorization-operations-hub",
+        "path": "frontend/src/lib/priorAuthNavigation.ts:151",
+        "route": "",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/App.jsx:125",
+        "route": "/access-control",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/App.jsx:1635",
+        "route": "/access-control",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Adaptive Training Path",
+    "canonicalKey": "adaptive path training",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/adaptive-training-path"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "backend/src/routes/ai.js:1067",
+        "route": "/adaptive-training-path",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Aging",
+    "canonicalKey": "aging",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/dashboard/billing/aging"
+    ],
+    "sourceProjects": [
+      "healthcare"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "healthcare",
+        "path": "src/app/dashboard/billing/aging/page.tsx",
+        "route": "/dashboard/billing/aging",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Aging Predictor",
+    "canonicalKey": "aging predictor",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/aging-predictor"
+    ],
+    "sourceProjects": [
+      "AIHealthcareBillingOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "backend/src/routes/ai-analysis.js:283",
+        "route": "/aging-predictor",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Aging Reports",
+    "canonicalKey": "aging report",
+    "aliases": [
+      "Aging Reports Page"
+    ],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/AgingReportsPage",
+      "/aging-reports"
+    ],
+    "sourceProjects": [
+      "AIHealthcareBillingOptimizer",
+      "healthcare"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/components/Sidebar.js:24",
+        "route": "",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/App.js:113",
+        "route": "/aging-reports",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/components/Dashboard.js:12",
+        "route": "/aging-reports",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/components/Sidebar.js:24",
+        "route": "/aging-reports",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "healthcare",
+        "path": "src/components/layout/Sidebar.tsx:76",
+        "route": "",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "frontend/src/pages/AgingReportsPage.js",
+        "route": "/AgingReportsPage",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "AI Predict",
     "canonicalKey": "ai predict",
     "aliases": [],
@@ -10,21 +225,12 @@
       "/ai-predict"
     ],
     "sourceProjects": [
-      "AIHealthcareBillingOptimizer",
-      "ihss_scheduling"
+      "AIHealthcareBillingOptimizer"
     ],
     "consolidatedFromApps": [
-      "healthcare-life-sciences/coaching-wellness-merged",
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "ihss_scheduling",
-        "path": "backend/routes/performance.js:8",
-        "route": "/ai-predict",
-        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
-      },
       {
         "kind": "api",
         "sourceProject": "AIHealthcareBillingOptimizer",
@@ -473,221 +679,6 @@
     ]
   },
   {
-    "name": "About",
-    "canonicalKey": "about",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/about"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/(marketing)/about/page.tsx",
-        "route": "/about",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Access Control",
-    "canonicalKey": "access control",
-    "aliases": [
-      "Access Controls"
-    ],
-    "kinds": [
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/access-control"
-    ],
-    "sourceProjects": [
-      "AIHIPAATrainingComplianceAuditor",
-      "ai-prior-authorization-operations-hub"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor",
-      "healthcare-life-sciences/pharmacy-operations-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "ai-prior-authorization-operations-hub",
-        "path": "frontend/src/lib/priorAuthNavigation.ts:151",
-        "route": "",
-        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:125",
-        "route": "/access-control",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1649",
-        "route": "/access-control",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Adaptive Training Path",
-    "canonicalKey": "adaptive path training",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/adaptive-training-path"
-    ],
-    "sourceProjects": [
-      "AIHIPAATrainingComplianceAuditor"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "backend/src/routes/ai.js:1067",
-        "route": "/adaptive-training-path",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Aging",
-    "canonicalKey": "aging",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/billing/aging"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/billing/aging/page.tsx",
-        "route": "/dashboard/billing/aging",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Aging Predictor",
-    "canonicalKey": "aging predictor",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/aging-predictor"
-    ],
-    "sourceProjects": [
-      "AIHealthcareBillingOptimizer"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIHealthcareBillingOptimizer",
-        "path": "backend/src/routes/ai-analysis.js:283",
-        "route": "/aging-predictor",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Aging Reports",
-    "canonicalKey": "aging report",
-    "aliases": [
-      "Aging Reports Page"
-    ],
-    "kinds": [
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/AgingReportsPage",
-      "/aging-reports"
-    ],
-    "sourceProjects": [
-      "AIHealthcareBillingOptimizer",
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIHealthcareBillingOptimizer",
-        "path": "frontend/src/components/Sidebar.js:24",
-        "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHealthcareBillingOptimizer",
-        "path": "frontend/src/App.js:113",
-        "route": "/aging-reports",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHealthcareBillingOptimizer",
-        "path": "frontend/src/components/Dashboard.js:12",
-        "route": "/aging-reports",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHealthcareBillingOptimizer",
-        "path": "frontend/src/components/Sidebar.js:24",
-        "route": "/aging-reports",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:76",
-        "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHealthcareBillingOptimizer",
-        "path": "frontend/src/pages/AgingReportsPage.js",
-        "route": "/AgingReportsPage",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Allergy Interaction Review",
     "canonicalKey": "allergy interaction review",
     "aliases": [],
@@ -733,67 +724,6 @@
         "sourceProject": "healthcare",
         "path": "src/components/layout/Sidebar.tsx:96",
         "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Ambient Scribe",
-    "canonicalKey": "ambient scribe",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/ai/ambient-scribe"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/ai/ambient-scribe/page.tsx",
-        "route": "/dashboard/ai/ambient-scribe",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Analytics Page",
-    "canonicalKey": "analytics",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/AnalyticsPage"
-    ],
-    "sourceProjects": [
-      "AIHealthcareBillingOptimizer",
-      "AIMentalHealthCompanion"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/elder-care-companion",
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIMentalHealthCompanion",
-        "path": "client/src/pages/AnalyticsPage.jsx",
-        "route": "/AnalyticsPage",
-        "originApp": "healthcare-life-sciences/elder-care-companion"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHealthcareBillingOptimizer",
-        "path": "frontend/src/pages/AnalyticsPage.js",
-        "route": "/AnalyticsPage",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -1066,7 +996,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPredictdisease",
-        "path": "backend/src/routes/ai.js:173",
+        "path": "backend/src/routes/ai.js:179",
         "route": "/analyze-risk",
         "originApp": "healthcare-life-sciences/patient-triagefor-er"
       },
@@ -1087,7 +1017,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:461",
+        "path": "frontend/src/App.jsx:447",
         "route": "/ai/analyze-risk",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -1173,7 +1103,7 @@
       "coaching-wellness",
       "dental",
       "healthcare",
-      "ihss_scheduling",
+      "industrial-capabilities-in-space",
       "physicalThreapy"
     ],
     "consolidatedFromApps": [
@@ -1190,6 +1120,55 @@
       "healthcare-life-sciences/physical-therapy-movement-analyzer"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAmbulanceEMSDispatch",
+        "path": "client/src/App.jsx:247",
+        "route": "*",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDrugInteractionChecker",
+        "path": "frontend/src/App.js:83",
+        "route": "*",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRadiologyReportGenerator",
+        "path": "server/index.js:39",
+        "route": "*",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareCompanion",
+        "path": "server/index.js:74",
+        "route": "*",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPatientTriageforER",
+        "path": "frontend/src/App.js:130",
+        "route": "*",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPredictdisease",
+        "path": "frontend/src/App.jsx:81",
+        "route": "*",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIRemotePatientMonitoring",
+        "path": "frontend/src/App.jsx:60",
+        "route": "/*",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
       {
         "kind": "page",
         "sourceProject": "AIHospitalBedResourceOptimizer",
@@ -1219,60 +1198,25 @@
         "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
       },
       {
-        "kind": "api",
-        "sourceProject": "AIHealthcareCompanion",
-        "path": "server/index.js:113",
+        "kind": "page",
+        "sourceProject": "AIAcceleratedrug",
+        "path": "frontend/src/App.jsx:543",
         "route": "*",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+        "originApp": "healthcare-life-sciences/acceleratedrug"
       },
       {
         "kind": "page",
-        "sourceProject": "AIPatientTriageforER",
-        "path": "frontend/src/App.js:130",
+        "sourceProject": "AIAutomatepharmaceutical",
+        "path": "frontend/src/App.jsx:78",
         "route": "*",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+        "originApp": "healthcare-life-sciences/acceleratedrug"
       },
       {
         "kind": "page",
-        "sourceProject": "AIPredictdisease",
-        "path": "frontend/src/App.jsx:81",
+        "sourceProject": "AIPrecisionFermentationProcessOptimizer",
+        "path": "client/src/App.jsx:126",
         "route": "*",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIRemotePatientMonitoring",
-        "path": "frontend/src/App.jsx:60",
-        "route": "/*",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAmbulanceEMSDispatch",
-        "path": "client/src/App.jsx:247",
-        "route": "*",
-        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIDrugInteractionChecker",
-        "path": "frontend/src/App.js:83",
-        "route": "*",
-        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIRadiologyReportGenerator",
-        "path": "server/index.js:35",
-        "route": "*",
-        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIIndustrialIoTAnomalyDetector",
-        "path": "frontend/src/App.jsx:110",
-        "route": "*",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+        "originApp": "healthcare-life-sciences/acceleratedrug"
       },
       {
         "kind": "page",
@@ -1291,30 +1235,30 @@
       {
         "kind": "page",
         "sourceProject": "ai-personalized-medicine",
-        "path": "frontend/src/App.tsx:60",
+        "path": "frontend/src/App.tsx:63",
         "route": "/*",
         "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
       },
       {
         "kind": "page",
-        "sourceProject": "AIAcceleratedrug",
-        "path": "frontend/src/App.jsx:543",
+        "sourceProject": "AIIndustrialIoTAnomalyDetector",
+        "path": "frontend/src/App.jsx:110",
         "route": "*",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "industrial-capabilities-in-space",
+        "path": "backend/server.js:43",
+        "route": "*",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
       },
       {
         "kind": "page",
-        "sourceProject": "AIAutomatepharmaceutical",
-        "path": "frontend/src/App.js:78",
+        "sourceProject": "industrial-capabilities-in-space",
+        "path": "frontend/src/App.tsx:19",
         "route": "*",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPrecisionFermentationProcessOptimizer",
-        "path": "client/src/App.jsx:126",
-        "route": "*",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
       },
       {
         "kind": "page",
@@ -1339,13 +1283,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "ihss_scheduling",
-        "path": "frontend/src/App.js:129",
-        "route": "*",
-        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIElderCareCompanion",
         "path": "frontend/src/App.js:93",
         "route": "*",
@@ -1357,6 +1294,13 @@
         "path": "client/src/App.jsx:46",
         "route": "*",
         "originApp": "healthcare-life-sciences/elder-care-companion"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "dental",
+        "path": "app/page.tsx",
+        "route": "/",
+        "originApp": "healthcare-life-sciences/dental-practice-manager"
       },
       {
         "kind": "page",
@@ -1388,15 +1332,8 @@
       },
       {
         "kind": "page",
-        "sourceProject": "dental",
-        "path": "app/page.tsx",
-        "route": "/",
-        "originApp": "healthcare-life-sciences/dental-practice-manager"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1679",
+        "path": "frontend/src/App.jsx:1665",
         "route": "*",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -1503,32 +1440,6 @@
     ]
   },
   {
-    "name": "Appeal",
-    "canonicalKey": "appeal",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/appeal"
-    ],
-    "sourceProjects": [
-      "AIHealthcareBillingOptimizer"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIHealthcareBillingOptimizer",
-        "path": "backend/src/routes/denials.js:123",
-        "route": "/:id/appeal",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Appeal Generator",
     "canonicalKey": "appeal generator",
     "aliases": [],
@@ -1605,6 +1516,104 @@
     ]
   },
   {
+    "name": "Assess",
+    "canonicalKey": "assess",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/assess",
+      "/assess",
+      "/cases/:id/assess",
+      "/multimodal/assess"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor",
+      "AIHealthcareBillingOptimizer",
+      "AIHospiceCareManager",
+      "AIHospitalBedResourceOptimizer",
+      "AIIndustrialIoTAnomalyDetector",
+      "AIMedicalDeviceComplianceManager",
+      "AIPatientTriageforER",
+      "AIPharmacyOperationsManager",
+      "AIPhysicalTherapyMovementAnalyzer"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/elder-care-companion",
+      "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/industrial-io-t-anomaly-detector",
+      "healthcare-life-sciences/patient-triagefor-er",
+      "healthcare-life-sciences/pharmacy-operations-manager",
+      "healthcare-life-sciences/physical-therapy-movement-analyzer"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPatientTriageforER",
+        "path": "backend/routes/integrations.js:287",
+        "route": "/multimodal/assess",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospitalBedResourceOptimizer",
+        "path": "backend/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPharmacyOperationsManager",
+        "path": "backend/routes/adverseEvents.js:53",
+        "route": "/:id/assess",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIIndustrialIoTAnomalyDetector",
+        "path": "backend/routes/sensorCalibrationDrift.js:19",
+        "route": "/assess",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospiceCareManager",
+        "path": "server/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
+        "path": "backend/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "backend/src/routes/minimumNecessaryTrainingDrift.js:25",
+        "route": "/assess",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "backend/src/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "server/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
     "name": "Audit Anomaly Detection",
     "canonicalKey": "anomaly audit detection",
     "aliases": [],
@@ -1624,7 +1633,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:739",
+        "path": "server/routes/ai.js:740",
         "route": "/audit-anomaly-detection",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -1664,23 +1673,9 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "ai-prior-authorization-operations-hub",
-        "path": "frontend/src/lib/priorAuthNavigation.ts:150",
-        "route": "",
-        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIHealthcareCompanion",
-        "path": "server/routes/admin.js:69",
-        "route": "/audit-logs",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
-      },
-      {
         "kind": "api",
         "sourceProject": "AIPathologySlideAnalyzer",
-        "path": "backend/src/server.js:603",
+        "path": "backend/src/server.js:614",
         "route": "/api/audit-logs",
         "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
       },
@@ -1714,8 +1709,22 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIHealthcareCompanion",
+        "path": "server/routes/admin.js:69",
+        "route": "/audit-logs",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "ai-prior-authorization-operations-hub",
+        "path": "frontend/src/lib/priorAuthNavigation.ts:150",
+        "route": "",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
-        "path": "backend/routes/ai.js:150",
+        "path": "backend/routes/ai.js:157",
         "route": "/audit-logs",
         "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
       },
@@ -1729,7 +1738,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1645",
+        "path": "frontend/src/App.jsx:1631",
         "route": "/audit-logs",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -1776,7 +1785,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:300",
+        "path": "server/routes/ai.js:301",
         "route": "/audit-report",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -1828,7 +1837,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:778",
+        "path": "server/routes/ai.js:779",
         "route": "/audit-summary",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -1863,6 +1872,27 @@
     "evidence": [
       {
         "kind": "api",
+        "sourceProject": "AIAutomatepharmaceutical",
+        "path": "backend/src/routes/aiFeatures.js:307",
+        "route": "/audit-trail",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIAutomatepharmaceutical",
+        "path": "frontend/src/components/Navbar.jsx:14",
+        "route": "",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAutomatepharmaceutical",
+        "path": "frontend/src/pages/AuditTrail.jsx",
+        "route": "/AuditTrail",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIClinicalTrialMatching",
         "path": "backend/src/routes/compliance.js:125",
         "route": "/audit-trail",
@@ -1874,27 +1904,6 @@
         "path": "backend/src/routes/compliance.js:74",
         "route": "/audit-trail",
         "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAutomatepharmaceutical",
-        "path": "backend/src/routes/aiFeatures.js:307",
-        "route": "/audit-trail",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAutomatepharmaceutical",
-        "path": "frontend/src/components/Navbar.js:14",
-        "route": "",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAutomatepharmaceutical",
-        "path": "frontend/src/pages/AuditTrail.js",
-        "route": "/AuditTrail",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
       },
       {
         "kind": "navigation",
@@ -2026,7 +2035,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1656",
+        "path": "frontend/src/App.jsx:1642",
         "route": "/baa-renewals",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -2075,7 +2084,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:469",
+        "path": "frontend/src/App.jsx:455",
         "route": "/ai/baa-review",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -2108,42 +2117,8 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1642",
+        "path": "frontend/src/App.jsx:1628",
         "route": "/baas",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Billing Coder",
-    "canonicalKey": "billing coder",
-    "aliases": [],
-    "kinds": [
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/dashboard/ai/billing-coder"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:116",
-        "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/ai/billing-coder/page.tsx",
-        "route": "/dashboard/ai/billing-coder",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -2242,19 +2217,30 @@
       "Calibration Page"
     ],
     "kinds": [
+      "api",
       "page"
     ],
     "routes": [
       "/CalibrationPage",
-      "/calibration"
+      "/calibration",
+      "/instruments/:id/calibration"
     ],
     "sourceProjects": [
-      "AIMedicalDeviceComplianceManager"
+      "AIMedicalDeviceComplianceManager",
+      "tetrascience"
     ],
     "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/industrial-io-t-anomaly-detector"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "tetrascience",
+        "path": "backend/src/routes/assayWorkflow.ts:9",
+        "route": "/instruments/:id/calibration",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
       {
         "kind": "page",
         "sourceProject": "AIMedicalDeviceComplianceManager",
@@ -2298,7 +2284,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1643",
+        "path": "server/routes/ai.js:1644",
         "route": "/calibration-drift-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -2324,7 +2310,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1603",
+        "path": "server/routes/ai.js:1604",
         "route": "/calibration-schedule-optimizer",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -2429,7 +2415,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1112",
+        "path": "server/routes/ai.js:1113",
         "route": "/capa-effectiveness",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -2455,7 +2441,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1047",
+        "path": "server/routes/ai.js:1048",
         "route": "/capa-root-cause",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -2482,7 +2468,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1663",
+        "path": "frontend/src/App.jsx:1649",
         "route": "/cf-adaptive-workforce-training-with-role-ba",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -2516,7 +2502,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1661",
+        "path": "frontend/src/App.jsx:1647",
         "route": "/cf-agentic-compliance-auditor-continuously-",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -2564,34 +2550,8 @@
     ]
   },
   {
-    "name": "Cf Automated Prior Auth Submission And Status",
-    "canonicalKey": "and auth automated cf prior status submission",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/cf-automated-prior-auth-submission-and-status"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/cf-automated-prior-auth-submission-and-status/page.tsx",
-        "route": "/dashboard/batch10/cf-automated-prior-auth-submission-and-status",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Cf Breach Simulation Gamified Exercises Sco",
-    "canonicalKey": "breach cf exercises gamified sco simulation",
+    "canonicalKey": "breach cf exercise gamified sco simulation",
     "aliases": [],
     "kinds": [
       "page"
@@ -2610,7 +2570,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1662",
+        "path": "frontend/src/App.jsx:1648",
         "route": "/cf-breach-simulation-gamified-exercises-sco",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -2658,32 +2618,6 @@
     ]
   },
   {
-    "name": "Cf Dicom Viewer With AI Image Triage",
-    "canonicalKey": "ai cf dicom image triage viewer with",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/cf-dicom-viewer-with-ai-image-triage"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/cf-dicom-viewer-with-ai-image-triage/page.tsx",
-        "route": "/dashboard/batch10/cf-dicom-viewer-with-ai-image-triage",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Cf Ocr Policy Automation Extracting Require",
     "canonicalKey": "automation cf extracting ocr policy require",
     "aliases": [],
@@ -2704,7 +2638,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1666",
+        "path": "frontend/src/App.jsx:1652",
         "route": "/cf-ocr-policy-automation-extracting-require",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -2713,32 +2647,6 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/pages/CfOcrPolicyAutomationExtractingRequire.jsx",
         "route": "/CfOcrPolicyAutomationExtractingRequire",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Cf Patient Education Generator Per Condition Per",
-    "canonicalKey": "cf condition education generator patient per",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/cf-patient-education-generator-per-condition-per"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/cf-patient-education-generator-per-condition-per/page.tsx",
-        "route": "/dashboard/batch10/cf-patient-education-generator-per-condition-per",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -2812,32 +2720,6 @@
     ]
   },
   {
-    "name": "Cf Population Health Stratification Outreach Orchestration",
-    "canonicalKey": "cf health orchestration outreach population stratification",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/cf-population-health-stratification-outreach-orchestration"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/cf-population-health-stratification-outreach-orchestration/page.tsx",
-        "route": "/dashboard/batch10/cf-population-health-stratification-outreach-orchestration",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Cf Prior Auth Automation Submitting Followi",
     "canonicalKey": "auth automation cf followi prior submitting",
     "aliases": [],
@@ -2892,7 +2774,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1664",
+        "path": "frontend/src/App.jsx:1650",
         "route": "/cf-real-time-access-monitoring-flagging-bul",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -2901,32 +2783,6 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/pages/CfRealTimeAccessMonitoringFlaggingBul.jsx",
         "route": "/CfRealTimeAccessMonitoringFlaggingBul",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Cf Revenue Cycle Automation Agent Identify Billing",
-    "canonicalKey": "agent automation billing cf cycle identify revenue",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/cf-revenue-cycle-automation-agent-identify-billing"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/cf-revenue-cycle-automation-agent-identify-billing/page.tsx",
-        "route": "/dashboard/batch10/cf-revenue-cycle-automation-agent-identify-billing",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -2966,32 +2822,6 @@
     ]
   },
   {
-    "name": "Cf Telehealth Ambient Scribe Live Clinical Decision",
-    "canonicalKey": "ambient cf clinical decision live scribe telehealth",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/cf-telehealth-ambient-scribe-live-clinical-decision"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/cf-telehealth-ambient-scribe-live-clinical-decision/page.tsx",
-        "route": "/dashboard/batch10/cf-telehealth-ambient-scribe-live-clinical-decision",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Cf Vendor Risk Management Ingesting Soc 2",
     "canonicalKey": "2 cf ingesting risk soc vendor",
     "aliases": [],
@@ -3011,7 +2841,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1665",
+        "path": "frontend/src/App.jsx:1651",
         "route": "/cf-vendor-risk-management-ingesting-soc-2",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -3106,7 +2936,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1473",
+        "path": "server/routes/ai.js:1474",
         "route": "/change-impact-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -3177,7 +3007,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1541",
+        "path": "server/routes/ai.js:1542",
         "route": "/change-risk-assessment",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -3359,19 +3189,16 @@
     "routes": [
       "/:id/compliance-check",
       "/ai/check-compliance",
-      "/check-compliance",
-      "/compliance-check"
+      "/check-compliance"
     ],
     "sourceProjects": [
       "AIClinicalTrialMatching",
       "AIHIPAATrainingComplianceAuditor",
-      "AIPharmacyOperationsManager",
-      "tetrascience"
+      "AIPharmacyOperationsManager"
     ],
     "consolidatedFromApps": [
       "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged",
       "healthcare-life-sciences/hipaa-training-compliance-auditor",
-      "healthcare-life-sciences/industrial-io-t-anomaly-detector",
       "healthcare-life-sciences/pharmacy-operations-manager"
     ],
     "evidence": [
@@ -3381,13 +3208,6 @@
         "path": "backend/routes/controlled.js:76",
         "route": "/:id/compliance-check",
         "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "tetrascience",
-        "path": "backend/src/routes/ai.ts:336",
-        "route": "/compliance-check",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
       },
       {
         "kind": "api",
@@ -3413,7 +3233,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:463",
+        "path": "frontend/src/App.jsx:449",
         "route": "/ai/check-compliance",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -3439,7 +3259,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:682",
+        "path": "server/routes/ai.js:683",
         "route": "/checklist-assessment",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -3465,7 +3285,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:623",
+        "path": "server/routes/ai.js:624",
         "route": "/checklist-auto-generate",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -3552,6 +3372,7 @@
     "name": "Claims",
     "canonicalKey": "claim",
     "aliases": [
+      "Claim",
       "Claims Management",
       "Claims Page"
     ],
@@ -3566,22 +3387,43 @@
       "/claims",
       "/cms/claims",
       "/dashboard/billing/claims",
-      "/dashboard/claims"
+      "/dashboard/claims",
+      "/integrations/claim"
     ],
     "sourceProjects": [
       "AIHealthcareBillingOptimizer",
       "AIHospiceCareManager",
+      "AIPathologySlideAnalyzer",
+      "AIPatientTriageforER",
       "AIPharmacyOperationsManager",
+      "AIResearchLiteratureAgent",
       "dental",
       "healthcare"
     ],
     "consolidatedFromApps": [
+      "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged",
+      "healthcare-life-sciences/ambulance-ems-dispatch",
       "healthcare-life-sciences/dental-practice-manager",
       "healthcare-life-sciences/elder-care-companion",
       "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/patient-triagefor-er",
       "healthcare-life-sciences/pharmacy-operations-manager"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPathologySlideAnalyzer",
+        "path": "backend/src/governance/router.js:246",
+        "route": "/integrations/claim",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPatientTriageforER",
+        "path": "backend/governance/router.js:246",
+        "route": "/integrations/claim",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
       {
         "kind": "page",
         "sourceProject": "AIPharmacyOperationsManager",
@@ -3602,6 +3444,13 @@
         "path": "frontend/src/pages/Dashboard.js:34",
         "route": "/claims",
         "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIResearchLiteratureAgent",
+        "path": "backend/governance/router.js:264",
+        "route": "/integrations/claim",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
       },
       {
         "kind": "api",
@@ -3702,7 +3551,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:388",
+        "path": "server/routes/ai.js:389",
         "route": "/classification-advisor",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -3752,7 +3601,7 @@
   },
   {
     "name": "Clinical Notes Upload",
-    "canonicalKey": "clinical notes upload",
+    "canonicalKey": "clinical note upload",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -3770,32 +3619,6 @@
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "frontend/src/components/Sidebar.js:48",
         "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Clinical Workflows",
-    "canonicalKey": "clinical workflow",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/features/clinical-workflows"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/(marketing)/features/clinical-workflows/page.tsx",
-        "route": "/features/clinical-workflows",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -3980,7 +3803,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1883",
+        "path": "server/routes/ai.js:1884",
         "route": "/complaint-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -4043,7 +3866,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:83",
+        "path": "server/routes/ai.js:84",
         "route": "/compliance-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -4145,6 +3968,102 @@
         "sourceProject": "healthcare",
         "path": "ios-app/PracticeFlux/Core/Networking/Endpoints.swift:113",
         "route": "/appointments/\\(id)/confirm",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Connector Failures",
+    "canonicalKey": "connector failure",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/connector-failures"
+    ],
+    "sourceProjects": [
+      "AIHealthcareBillingOptimizer",
+      "AIHospiceCareManager",
+      "AIHospitalBedResourceOptimizer",
+      "AIMedicalDeviceComplianceManager",
+      "AIPhysicalTherapyMovementAnalyzer"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/elder-care-companion",
+      "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/pharmacy-operations-manager",
+      "healthcare-life-sciences/physical-therapy-movement-analyzer"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIHospitalBedResourceOptimizer",
+        "path": "backend/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospitalBedResourceOptimizer",
+        "path": "backend/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospiceCareManager",
+        "path": "server/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospiceCareManager",
+        "path": "server/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
+        "path": "backend/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
+        "path": "backend/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "backend/src/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "backend/src/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "server/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "server/governance/routerFactory.js:321",
+        "route": "/connector-failures",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -4273,14 +4192,14 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1637",
+        "path": "frontend/src/App.jsx:1623",
         "route": "/courses",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:407",
+        "path": "frontend/src/App.jsx:393",
         "route": "/courses",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -4313,14 +4232,14 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1646",
+        "path": "frontend/src/App.jsx:1632",
         "route": "/deadlines",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:413",
+        "path": "frontend/src/App.jsx:399",
         "route": "/deadlines",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -4419,40 +4338,6 @@
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "frontend/src/components/Sidebar.js:36",
         "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Denial Predictor",
-    "canonicalKey": "denial predictor",
-    "aliases": [],
-    "kinds": [
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/dashboard/ai/denial-predictor"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:117",
-        "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/ai/denial-predictor/page.tsx",
-        "route": "/dashboard/ai/denial-predictor",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -4622,7 +4507,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:873",
+        "path": "server/routes/ai.js:874",
         "route": "/document-compliance-check",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -4648,7 +4533,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:822",
+        "path": "server/routes/ai.js:823",
         "route": "/document-generator",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -4662,13 +4547,13 @@
       "Documents Page"
     ],
     "kinds": [
-      "model",
       "navigation",
       "page"
     ],
     "routes": [
       "/DocumentDetail",
       "/DocumentsPage",
+      "/api/documents",
       "/dashboard/documents",
       "/documents"
     ],
@@ -4677,13 +4562,13 @@
       "AIHIPAATrainingComplianceAuditor",
       "AIMedicalDeviceComplianceManager",
       "ai-prior-authorization-operations-hub",
-      "healthcare",
-      "tetrascience"
+      "alzheimers-research-care-operations-hub",
+      "healthcare"
     ],
     "consolidatedFromApps": [
       "healthcare-life-sciences/acceleratedrug",
+      "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged",
       "healthcare-life-sciences/hipaa-training-compliance-auditor",
-      "healthcare-life-sciences/industrial-io-t-anomaly-detector",
       "healthcare-life-sciences/pharmacy-operations-manager"
     ],
     "evidence": [
@@ -4695,46 +4580,18 @@
         "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
       },
       {
-        "kind": "model",
-        "sourceProject": "tetrascience",
-        "path": "backend/src/models/Document.ts",
-        "route": "",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "tetrascience",
-        "path": "frontend/src/components/Sidebar.tsx:39",
-        "route": "",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "tetrascience",
-        "path": "frontend/src/App.tsx:85",
-        "route": "/documents",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "tetrascience",
-        "path": "frontend/src/components/Sidebar.tsx:39",
-        "route": "/documents",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "tetrascience",
-        "path": "frontend/src/pages/Dashboard.tsx:107",
-        "route": "/documents",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIAutomatepharmaceutical",
-        "path": "frontend/src/pages/DocumentDetail.js",
+        "path": "frontend/src/pages/DocumentDetail.jsx",
         "route": "/DocumentDetail",
         "originApp": "healthcare-life-sciences/acceleratedrug"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "alzheimers-research-care-operations-hub",
+        "path": "src/app.js:418",
+        "route": "/api/documents",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
       },
       {
         "kind": "page",
@@ -4746,7 +4603,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1648",
+        "path": "frontend/src/App.jsx:1634",
         "route": "/documents",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -4877,29 +4734,18 @@
     "canonicalKey": "employee",
     "aliases": [],
     "kinds": [
-      "api",
       "page"
     ],
     "routes": [
-      "/employees",
-      "/gusto/employees"
+      "/employees"
     ],
     "sourceProjects": [
-      "AIHIPAATrainingComplianceAuditor",
-      "ihss_scheduling"
+      "AIHIPAATrainingComplianceAuditor"
     ],
     "consolidatedFromApps": [
-      "healthcare-life-sciences/coaching-wellness-merged",
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "ihss_scheduling",
-        "path": "backend/routes/hrisSync.js:23",
-        "route": "/gusto/employees",
-        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
-      },
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
@@ -4910,15 +4756,133 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1635",
+        "path": "frontend/src/App.jsx:1621",
         "route": "/employees",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:406",
+        "path": "frontend/src/App.jsx:392",
         "route": "/employees",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Evidence",
+    "canonicalKey": "evidence",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/evidence",
+      "/cases/:id/evidence",
+      "/evidence",
+      "/runs/:id/evidence",
+      "/workspaces/:workspaceId/evidence"
+    ],
+    "sourceProjects": [
+      "AIAgingInPlaceHomeModificationAssessor",
+      "AIAmbulanceEMSDispatch",
+      "AIClinicalTrialMatching",
+      "AIDentalLabCaseManager",
+      "AIDrugInteractionChecker",
+      "AIHealthcareBillingOptimizer",
+      "AIHospiceCareManager",
+      "AIHospitalBedResourceOptimizer",
+      "AIMedicalDeviceComplianceManager",
+      "AIPhysicalTherapyMovementAnalyzer",
+      "tetrascience"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged",
+      "healthcare-life-sciences/ambulance-ems-dispatch",
+      "healthcare-life-sciences/coaching-wellness-merged",
+      "healthcare-life-sciences/dental-practice-manager",
+      "healthcare-life-sciences/elder-care-companion",
+      "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/industrial-io-t-anomaly-detector",
+      "healthcare-life-sciences/pharmacy-operations-manager",
+      "healthcare-life-sciences/physical-therapy-movement-analyzer"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAmbulanceEMSDispatch",
+        "path": "server/routes/governedWorkflow.js:132",
+        "route": "/:id/evidence",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDrugInteractionChecker",
+        "path": "backend/src/routes/evidenceReview.js:35",
+        "route": "/workspaces/:workspaceId/evidence",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospitalBedResourceOptimizer",
+        "path": "backend/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIClinicalTrialMatching",
+        "path": "backend/src/routes/governedMatching.js:8",
+        "route": "/evidence",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "tetrascience",
+        "path": "backend/src/routes/assayWorkflow.ts:14",
+        "route": "/runs/:id/evidence",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAgingInPlaceHomeModificationAssessor",
+        "path": "backend/routes/governedWorkflow.js:132",
+        "route": "/:id/evidence",
+        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospiceCareManager",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDentalLabCaseManager",
+        "path": "backend/routes/governedWorkflow.js:76",
+        "route": "/cases/:id/evidence",
+        "originApp": "healthcare-life-sciences/dental-practice-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
+        "path": "backend/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "backend/src/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -4984,6 +4948,13 @@
     ],
     "evidence": [
       {
+        "kind": "api",
+        "sourceProject": "AIRadiologyReportGenerator",
+        "path": "server/routes/ai.js:1200",
+        "route": "/dtc/purchase/:feature",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
         "kind": "page",
         "sourceProject": "ai-prior-authorization-operations-hub",
         "path": "frontend/src/app/(protected)/prior-auth/[feature]/page.tsx",
@@ -4998,16 +4969,9 @@
         "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
       },
       {
-        "kind": "api",
-        "sourceProject": "AIRadiologyReportGenerator",
-        "path": "server/routes/ai.js:1196",
-        "route": "/dtc/purchase/:feature",
-        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1655",
+        "path": "frontend/src/App.jsx:1641",
         "route": "/ai/:feature",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -5041,7 +5005,7 @@
       {
         "kind": "navigation",
         "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:140",
+        "path": "src/components/layout/Sidebar.tsx:132",
         "route": "",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -5126,14 +5090,14 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:462",
+        "path": "frontend/src/App.jsx:448",
         "route": "/ai/gap-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:184",
+        "path": "server/routes/ai.js:185",
         "route": "/gap-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -5290,7 +5254,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1667",
+        "path": "frontend/src/App.jsx:1653",
         "route": "/gap-limited-vendor-security-assessment-depth",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -5380,32 +5344,6 @@
     ]
   },
   {
-    "name": "Gap No Bed Or Management",
-    "canonicalKey": "bed gap no or",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-bed-or-management"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-bed-or-management/page.tsx",
-        "route": "/dashboard/batch10/gap-no-bed-or-management",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Gap No Breach Simulation Tabletop Endpoint",
     "canonicalKey": "breach endpoint gap no simulation tabletop",
     "aliases": [],
@@ -5426,7 +5364,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1668",
+        "path": "frontend/src/App.jsx:1654",
         "route": "/gap-no-breach-simulation-tabletop-endpoint",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -5623,7 +5561,7 @@
   },
   {
     "name": "Gap No Denial Analyzer Predict Reversals Rec",
-    "canonicalKey": "analyzer denial gap no predict rec reversals",
+    "canonicalKey": "analyzer denial gap no predict rec reversal",
     "aliases": [],
     "kinds": [
       "page"
@@ -5658,32 +5596,6 @@
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "frontend/src/pages/GapNoDenialAnalyzerPredictReversalsRec.jsx",
         "route": "/GapNoDenialAnalyzerPredictReversalsRec",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Dicom Aware Radiology AI Viewer",
-    "canonicalKey": "ai aware dicom gap no radiology viewer",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-dicom-aware-radiology-ai-viewer"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-dicom-aware-radiology-ai-viewer/page.tsx",
-        "route": "/dashboard/batch10/gap-no-dicom-aware-radiology-ai-viewer",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -5778,7 +5690,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1672",
+        "path": "frontend/src/App.jsx:1658",
         "route": "/gap-no-ehr-system-integration",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -5812,7 +5724,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1673",
+        "path": "frontend/src/App.jsx:1659",
         "route": "/gap-no-external-regulator-communication-work",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -5867,32 +5779,6 @@
     ]
   },
   {
-    "name": "Gap No Hie State Immunization Registry Feeds",
-    "canonicalKey": "feed gap hie immunization no registry state",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-hie-state-immunization-registry-feeds"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-hie-state-immunization-registry-feeds/page.tsx",
-        "route": "/dashboard/batch10/gap-no-hie-state-immunization-registry-feeds",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Gap No Insider Threat Behavior Baseline Drif",
     "canonicalKey": "baseline behavior drif gap insider no threat",
     "aliases": [],
@@ -5913,7 +5799,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1669",
+        "path": "frontend/src/App.jsx:1655",
         "route": "/gap-no-insider-threat-behavior-baseline-drif",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -5922,32 +5808,6 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/pages/GapNoInsiderThreatBehaviorBaselineDrif.jsx",
         "route": "/GapNoInsiderThreatBehaviorBaselineDrif",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Live Telehealth Ambient Scribe Integration",
-    "canonicalKey": "ambient gap integration live no scribe telehealth",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-live-telehealth-ambient-scribe-integration"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-live-telehealth-ambient-scribe-integration/page.tsx",
-        "route": "/dashboard/batch10/gap-no-live-telehealth-ambient-scribe-integration",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -5973,7 +5833,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1675",
+        "path": "frontend/src/App.jsx:1661",
         "route": "/gap-no-multi-tenant-covered-entity-isolation",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -5982,32 +5842,6 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/pages/GapNoMultiTenantCoveredEntityIsolation.jsx",
         "route": "/GapNoMultiTenantCoveredEntityIsolation",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Multilingual Patient Education Generator",
-    "canonicalKey": "education gap generator multilingual no patient",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-multilingual-patient-education-generator"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-multilingual-patient-education-generator/page.tsx",
-        "route": "/dashboard/batch10/gap-no-multilingual-patient-education-generator",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -6072,58 +5906,6 @@
     ]
   },
   {
-    "name": "Gap No Outbound AI Driven No Show",
-    "canonicalKey": "ai driven gap no outbound show",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-outbound-ai-driven-no-show"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-outbound-ai-driven-no-show/page.tsx",
-        "route": "/dashboard/batch10/gap-no-outbound-ai-driven-no-show",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Patient Financing Options Beyond Stripe",
-    "canonicalKey": "beyond financing gap no options patient stripe",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-patient-financing-options-beyond-stripe"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-patient-financing-options-beyond-stripe/page.tsx",
-        "route": "/dashboard/batch10/gap-no-patient-financing-options-beyond-stripe",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Gap No Payer API Integration Real Time",
     "canonicalKey": "api gap integration no payer real time",
     "aliases": [],
@@ -6160,58 +5942,6 @@
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "frontend/src/pages/GapNoPayerApiIntegrationRealTime.jsx",
         "route": "/GapNoPayerApiIntegrationRealTime",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Pharmacy Direct Integration Only E",
-    "canonicalKey": "direct e gap integration no only pharmacy",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-pharmacy-direct-integration-only-e"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-pharmacy-direct-integration-only-e/page.tsx",
-        "route": "/dashboard/batch10/gap-no-pharmacy-direct-integration-only-e",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Population Health Stratification Dashboard Tied",
-    "canonicalKey": "dashboard gap health no population stratification tied",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-population-health-stratification-dashboard-tied"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-population-health-stratification-dashboard-tied/page.tsx",
-        "route": "/dashboard/batch10/gap-no-population-health-stratification-dashboard-tied",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -6299,32 +6029,6 @@
     ]
   },
   {
-    "name": "Gap No Real Time Or Bed Management",
-    "canonicalKey": "bed gap no or real time",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-real-time-or-bed-management"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-real-time-or-bed-management/page.tsx",
-        "route": "/dashboard/batch10/gap-no-real-time-or-bed-management",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
     "name": "Gap No Real Time Phi Streaming Monitor",
     "canonicalKey": "gap monitor no phi real streaming time",
     "aliases": [],
@@ -6345,7 +6049,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1671",
+        "path": "frontend/src/App.jsx:1657",
         "route": "/gap-no-real-time-phi-streaming-monitor",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -6354,84 +6058,6 @@
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
         "path": "frontend/src/pages/GapNoRealTimePhiStreamingMonitor.jsx",
         "route": "/GapNoRealTimePhiStreamingMonitor",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Real Time Vitals Device Streaming",
-    "canonicalKey": "device gap no real streaming time vitals",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-real-time-vitals-device-streaming"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-real-time-vitals-device-streaming/page.tsx",
-        "route": "/dashboard/batch10/gap-no-real-time-vitals-device-streaming",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Referral Network Management",
-    "canonicalKey": "gap network no referral",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-referral-network-management"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-referral-network-management/page.tsx",
-        "route": "/dashboard/batch10/gap-no-referral-network-management",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Gap No Telehealth Video Infrastructure",
-    "canonicalKey": "gap infrastructure no telehealth video",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/dashboard/batch10/gap-no-telehealth-video-infrastructure"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/batch10/gap-no-telehealth-video-infrastructure/page.tsx",
-        "route": "/dashboard/batch10/gap-no-telehealth-video-infrastructure",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -6457,7 +6083,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1670",
+        "path": "frontend/src/App.jsx:1656",
         "route": "/gap-no-user-facing-dashboard-backend-api",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -6532,7 +6158,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1674",
+        "path": "frontend/src/App.jsx:1660",
         "route": "/gap-no-webhook-surface-for-siem-integration",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -6806,7 +6432,7 @@
       {
         "kind": "navigation",
         "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:136",
+        "path": "src/components/layout/Sidebar.tsx:128",
         "route": "",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -6883,7 +6509,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:464",
+        "path": "frontend/src/App.jsx:450",
         "route": "/ai/generate-audit-report",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -6960,7 +6586,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:460",
+        "path": "frontend/src/App.jsx:446",
         "route": "/ai/generate-policy",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -7002,7 +6628,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:465",
+        "path": "frontend/src/App.jsx:451",
         "route": "/ai/generate-quiz",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -7065,7 +6691,7 @@
       {
         "kind": "navigation",
         "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:142",
+        "path": "src/components/layout/Sidebar.tsx:134",
         "route": "",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -7147,7 +6773,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:466",
+        "path": "frontend/src/App.jsx:452",
         "route": "/ai/incident-response",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -7157,23 +6783,33 @@
     "name": "Incidents",
     "canonicalKey": "incident",
     "aliases": [
-      "Incident"
+      "Incident",
+      "Incidents Page"
     ],
     "kinds": [
       "api",
       "page"
     ],
     "routes": [
+      "/IncidentsPage",
+      "/api/incidents",
       "/incidents",
       "/sla/incident"
     ],
     "sourceProjects": [
       "AIAmbulanceEMSDispatch",
+      "AIElderCareCompanion",
       "AIHIPAATrainingComplianceAuditor",
-      "AIIndustrialIoTAnomalyDetector"
+      "AIIndustrialIoTAnomalyDetector",
+      "ai-personalized-medicine",
+      "alzheimers-research-care-operations-hub",
+      "ihss_scheduling"
     ],
     "consolidatedFromApps": [
+      "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged",
       "healthcare-life-sciences/ambulance-ems-dispatch",
+      "healthcare-life-sciences/coaching-wellness-merged",
+      "healthcare-life-sciences/elder-care-companion",
       "healthcare-life-sciences/hipaa-training-compliance-auditor",
       "healthcare-life-sciences/industrial-io-t-anomaly-detector"
     ],
@@ -7186,11 +6822,46 @@
         "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
       },
       {
+        "kind": "page",
+        "sourceProject": "AIAmbulanceEMSDispatch",
+        "path": "client/src/pages/IncidentsPage.jsx",
+        "route": "/IncidentsPage",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-personalized-medicine",
+        "path": "backend/routes/governedClinical.js:342",
+        "route": "/incidents",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "alzheimers-research-care-operations-hub",
+        "path": "src/app.js:549",
+        "route": "/api/incidents",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIIndustrialIoTAnomalyDetector",
         "path": "backend/routes/integrations.js:46",
         "route": "/sla/incident",
         "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ihss_scheduling",
+        "path": "backend/routes/care.js:149",
+        "route": "/incidents",
+        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIElderCareCompanion",
+        "path": "backend/routes/careOperations.js:101",
+        "route": "/incidents",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
       },
       {
         "kind": "page",
@@ -7202,14 +6873,14 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1641",
+        "path": "frontend/src/App.jsx:1627",
         "route": "/incidents",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:410",
+        "path": "frontend/src/App.jsx:396",
         "route": "/incidents",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -7253,27 +6924,6 @@
         "originApp": "healthcare-life-sciences/elder-care-companion"
       },
       {
-        "kind": "page",
-        "sourceProject": "AIOptometryAssistant",
-        "path": "frontend/src/App.jsx:2918",
-        "route": "/insurance",
-        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIOptometryAssistant",
-        "path": "frontend/src/App.jsx:296",
-        "route": "/insurance",
-        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIOptometryAssistant",
-        "path": "frontend/src/App.jsx:427",
-        "route": "/insurance",
-        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
-      },
-      {
         "kind": "api",
         "sourceProject": "AIDentalPracticeManager",
         "path": "backend/routes/reports.js:112",
@@ -7300,6 +6950,27 @@
         "path": "frontend/src/pages/Dashboard.js:30",
         "route": "/insurance",
         "originApp": "healthcare-life-sciences/dental-practice-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIOptometryAssistant",
+        "path": "frontend/src/App.jsx:2918",
+        "route": "/insurance",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIOptometryAssistant",
+        "path": "frontend/src/App.jsx:296",
+        "route": "/insurance",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIOptometryAssistant",
+        "path": "frontend/src/App.jsx:427",
+        "route": "/insurance",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
       },
       {
         "kind": "page",
@@ -7376,10 +7047,12 @@
       "Integrations Page"
     ],
     "kinds": [
+      "api",
       "navigation",
       "page"
     ],
     "routes": [
+      "/:id/integrations",
       "/Integrations",
       "/IntegrationsPage",
       "/integrations"
@@ -7388,15 +7061,34 @@
       "AIClinicalTrialMatching",
       "AIDentalPracticeManager",
       "AIHealthcareBillingOptimizer",
-      "AIPharmacyOperationsManager"
+      "AIPathologySlideAnalyzer",
+      "AIPatientTriageforER",
+      "AIPharmacyOperationsManager",
+      "AIResearchLiteratureAgent"
     ],
     "consolidatedFromApps": [
       "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged",
+      "healthcare-life-sciences/ambulance-ems-dispatch",
       "healthcare-life-sciences/dental-practice-manager",
       "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/patient-triagefor-er",
       "healthcare-life-sciences/pharmacy-operations-manager"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPathologySlideAnalyzer",
+        "path": "backend/src/governance/router.js:156",
+        "route": "/:id/integrations",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPatientTriageforER",
+        "path": "backend/governance/router.js:156",
+        "route": "/:id/integrations",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
       {
         "kind": "page",
         "sourceProject": "AIPharmacyOperationsManager",
@@ -7416,6 +7108,20 @@
         "sourceProject": "AIClinicalTrialMatching",
         "path": "frontend/src/App.js:53",
         "route": "/integrations",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIResearchLiteratureAgent",
+        "path": "backend/governance/router.js:174",
+        "route": "/:id/integrations",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIClinicalTrialMatching",
+        "path": "frontend/src/pages/IntegrationsPage.js",
+        "route": "/IntegrationsPage",
         "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
       },
       {
@@ -7459,13 +7165,6 @@
         "path": "frontend/src/components/Sidebar.js:35",
         "route": "/integrations",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIClinicalTrialMatching",
-        "path": "frontend/src/pages/IntegrationsPage.js",
-        "route": "/IntegrationsPage",
-        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
       },
       {
         "kind": "page",
@@ -7645,13 +7344,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "physicalThreapy",
-        "path": "app/layout.tsx",
-        "route": "/",
-        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
-      },
-      {
-        "kind": "page",
         "sourceProject": "dental",
         "path": "app/dashboard/layout.tsx",
         "route": "/dashboard",
@@ -7663,6 +7355,13 @@
         "path": "app/layout.tsx",
         "route": "/",
         "originApp": "healthcare-life-sciences/dental-practice-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "physicalThreapy",
+        "path": "app/layout.tsx",
+        "route": "/",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
       },
       {
         "kind": "page",
@@ -7806,7 +7505,7 @@
       {
         "kind": "navigation",
         "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:138",
+        "path": "src/components/layout/Sidebar.tsx:130",
         "route": "",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -7860,18 +7559,28 @@
       "page"
     ],
     "routes": [
+      "/api/auth/logout",
       "/auth/logout",
       "/logout"
     ],
     "sourceProjects": [
+      "alzheimers-research-care-operations-hub",
       "dental",
       "healthcare"
     ],
     "consolidatedFromApps": [
+      "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged",
       "healthcare-life-sciences/dental-practice-manager",
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "alzheimers-research-care-operations-hub",
+        "path": "src/app.js:44",
+        "route": "/api/auth/logout",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
       {
         "kind": "page",
         "sourceProject": "dental",
@@ -7923,18 +7632,22 @@
       "page"
     ],
     "routes": [
+      "/api/auth/me",
       "/auth/me",
       "/me"
     ],
     "sourceProjects": [
+      "AIAcceleratedrug",
       "AIAgingInPlaceHomeModificationAssessor",
       "AIAmbulanceEMSDispatch",
       "AIAutomatepharmaceutical",
       "AIBloodBankDonationCenter",
+      "AIClinicalTrialMatching",
       "AIDentalLabCaseManager",
       "AIDentalPracticeManager",
       "AIDrugInteractionChecker",
       "AIElderCareCompanion",
+      "AIHIPAATrainingComplianceAuditor",
       "AIHealthcareBillingOptimizer",
       "AIHealthcareCompanion",
       "AIHospiceCareManager",
@@ -7942,13 +7655,25 @@
       "AIIndustrialIoTAnomalyDetector",
       "AIMedicalDeviceComplianceManager",
       "AIMentalHealthCompanion",
+      "AINutritionDietitianAssistant",
+      "AIOptometryAssistant",
+      "AIPathologySlideAnalyzer",
       "AIPatientTriageforER",
       "AIPharmacyOperationsManager",
+      "AIPhysicalTherapyMovementAnalyzer",
       "AIPrecisionFermentationProcessOptimizer",
+      "AIPredictdisease",
       "AIRadiologyReportGenerator",
+      "AIRemotePatientMonitoring",
+      "AIResearchLiteratureAgent",
+      "AIVeterinaryClinicManager",
       "AIhomecompanion",
+      "AIpoweredembryo",
       "ai-personalized-medicine",
+      "alzheimers-research-care-operations-hub",
       "healthcare",
+      "ihss_scheduling",
+      "industrial-capabilities-in-space",
       "tetrascience"
     ],
     "consolidatedFromApps": [
@@ -7961,13 +7686,70 @@
       "healthcare-life-sciences/hipaa-training-compliance-auditor",
       "healthcare-life-sciences/industrial-io-t-anomaly-detector",
       "healthcare-life-sciences/patient-triagefor-er",
-      "healthcare-life-sciences/pharmacy-operations-manager"
+      "healthcare-life-sciences/pharmacy-operations-manager",
+      "healthcare-life-sciences/physical-therapy-movement-analyzer"
     ],
     "evidence": [
       {
         "kind": "api",
+        "sourceProject": "AIAmbulanceEMSDispatch",
+        "path": "server/routes/auth.js:100",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDrugInteractionChecker",
+        "path": "backend/src/routes/auth.js:57",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPathologySlideAnalyzer",
+        "path": "backend/src/server.js:128",
+        "route": "/api/auth/me",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRadiologyReportGenerator",
+        "path": "server/routes/auth.js:43",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareCompanion",
+        "path": "server/routes/auth.js:99",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPatientTriageforER",
+        "path": "backend/routes/auth.js:30",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictdisease",
+        "path": "backend/src/routes/auth.js:41",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRemotePatientMonitoring",
+        "path": "backend/src/routes/auth.js:57",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIBloodBankDonationCenter",
-        "path": "backend/routes/auth.js:85",
+        "path": "backend/routes/auth.js:89",
         "route": "/me",
         "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
       },
@@ -7981,65 +7763,30 @@
       {
         "kind": "api",
         "sourceProject": "AIPharmacyOperationsManager",
-        "path": "backend/routes/auth.js:37",
+        "path": "backend/routes/auth.js:39",
         "route": "/me",
         "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
       },
       {
         "kind": "api",
-        "sourceProject": "AIHealthcareCompanion",
-        "path": "server/routes/auth.js:98",
-        "route": "/me",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+        "sourceProject": "AIAcceleratedrug",
+        "path": "backend/runtimeAcceptance.js:95",
+        "route": "/auth/me",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
       },
       {
         "kind": "api",
-        "sourceProject": "AIPatientTriageforER",
-        "path": "backend/routes/auth.js:30",
+        "sourceProject": "AIAcceleratedrug",
+        "path": "backend/src/routes/auth.js:97",
         "route": "/me",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+        "originApp": "healthcare-life-sciences/acceleratedrug"
       },
       {
         "kind": "api",
-        "sourceProject": "AIAmbulanceEMSDispatch",
-        "path": "server/routes/auth.js:100",
-        "route": "/me",
-        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDrugInteractionChecker",
-        "path": "backend/src/routes/auth.js:55",
-        "route": "/me",
-        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIRadiologyReportGenerator",
-        "path": "server/routes/auth.js:23",
-        "route": "/me",
-        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIIndustrialIoTAnomalyDetector",
-        "path": "backend/routes/auth.js:69",
-        "route": "/me",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "tetrascience",
-        "path": "backend/src/routes/auth.ts:95",
-        "route": "/me",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "ai-personalized-medicine",
-        "path": "backend/routes/auth.js:21",
-        "route": "/me",
-        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+        "sourceProject": "AIAutomatepharmaceutical",
+        "path": "backend/runtimeAcceptance.js:97",
+        "route": "/auth/me",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
       },
       {
         "kind": "api",
@@ -8054,6 +7801,62 @@
         "path": "server/routes/auth.js:45",
         "route": "/me",
         "originApp": "healthcare-life-sciences/acceleratedrug"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIClinicalTrialMatching",
+        "path": "backend/src/routes/auth.js:44",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIResearchLiteratureAgent",
+        "path": "backend/routes/auth.js:18",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-personalized-medicine",
+        "path": "backend/routes/auth.js:46",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "alzheimers-research-care-operations-hub",
+        "path": "src/app.js:94",
+        "route": "/api/auth/me",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIIndustrialIoTAnomalyDetector",
+        "path": "backend/routes/auth.js:69",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIpoweredembryo",
+        "path": "backend/routes/auth.js:39",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "industrial-capabilities-in-space",
+        "path": "backend/routes/auth.js:49",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "tetrascience",
+        "path": "backend/src/routes/auth.ts:37",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
       },
       {
         "kind": "api",
@@ -8072,14 +7875,28 @@
       {
         "kind": "api",
         "sourceProject": "AIhomecompanion",
+        "path": "backend/governance/authRoutes.js:54",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIhomecompanion",
         "path": "backend/routes/auth.js:21",
         "route": "/me",
         "originApp": "healthcare-life-sciences/coaching-wellness-merged"
       },
       {
         "kind": "api",
+        "sourceProject": "ihss_scheduling",
+        "path": "backend/routes/auth.js:28",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIElderCareCompanion",
-        "path": "backend/routes/auth.js:75",
+        "path": "backend/routes/auth.js:71",
         "route": "/me",
         "originApp": "healthcare-life-sciences/elder-care-companion"
       },
@@ -8106,6 +7923,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AINutritionDietitianAssistant",
+        "path": "server/index.js:120",
+        "route": "/api/auth/me",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIDentalLabCaseManager",
         "path": "backend/routes/auth.js:25",
         "route": "/me",
@@ -8117,6 +7941,34 @@
         "path": "backend/routes/auth.js:37",
         "route": "/me",
         "originApp": "healthcare-life-sciences/dental-practice-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIOptometryAssistant",
+        "path": "backend/src/routes/auth.js:76",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
+        "path": "backend/routes/auth.js:87",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVeterinaryClinicManager",
+        "path": "server/routes/auth.js:49",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "backend/src/routes/auth.js:97",
+        "route": "/me",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "api",
@@ -8267,7 +8119,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1677",
+        "path": "frontend/src/App.jsx:1663",
         "route": "/minimum-necessary-training-drift",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -8342,7 +8194,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1366",
+        "path": "server/routes/ai.js:1367",
         "route": "/ncr-investigation-assistant",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -8368,7 +8220,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1430",
+        "path": "server/routes/ai.js:1431",
         "route": "/ncr-trend-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -8437,40 +8289,6 @@
         "sourceProject": "healthcare",
         "path": "src/app/dashboard/schedule/appointments/new/page.tsx",
         "route": "/dashboard/schedule/appointments/new",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "No Show Predictor",
-    "canonicalKey": "no predictor show",
-    "aliases": [],
-    "kinds": [
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/dashboard/ai/no-show-predictor"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:120",
-        "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/ai/no-show-predictor/page.tsx",
-        "route": "/dashboard/ai/no-show-predictor",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -8553,6 +8371,59 @@
         "kind": "navigation",
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "frontend/src/components/Sidebar.js:46",
+        "route": "",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Overview",
+    "canonicalKey": "overview",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "navigation"
+    ],
+    "routes": [
+      "/overview"
+    ],
+    "sourceProjects": [
+      "AIPhysicalTherapyMovementAnalyzer",
+      "AIPrecisionFermentationProcessOptimizer",
+      "AIVeterinaryClinicManager",
+      "healthcare"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/acceleratedrug",
+      "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/physical-therapy-movement-analyzer"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "AIPrecisionFermentationProcessOptimizer",
+        "path": "client/src/components/Sidebar.jsx:29",
+        "route": "",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
+        "path": "backend/routes/reports.js:6",
+        "route": "/overview",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVeterinaryClinicManager",
+        "path": "server/routes/reports.js:8",
+        "route": "/overview",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "healthcare",
+        "path": "src/components/layout/Sidebar.tsx:72",
         "route": "",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -8916,7 +8787,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1643",
+        "path": "frontend/src/App.jsx:1629",
         "route": "/phi-inventory",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -8925,22 +8796,27 @@
   {
     "name": "Plan",
     "canonicalKey": "plan",
-    "aliases": [],
+    "aliases": [
+      "Plans"
+    ],
     "kinds": [
       "api",
       "navigation"
     ],
     "routes": [
       "/:slug/plan",
-      "/plan"
+      "/plan",
+      "/plans"
     ],
     "sourceProjects": [
+      "AIElderCareCompanion",
       "AIHealthcareBillingOptimizer",
       "AIhomecompanion",
       "healthcare"
     ],
     "consolidatedFromApps": [
       "healthcare-life-sciences/coaching-wellness-merged",
+      "healthcare-life-sciences/elder-care-companion",
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
     ],
     "evidence": [
@@ -8950,6 +8826,13 @@
         "path": "backend/routes/energyArbitrage.js:37",
         "route": "/plan",
         "originApp": "healthcare-life-sciences/coaching-wellness-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIElderCareCompanion",
+        "path": "backend/routes/careOperations.js:62",
+        "route": "/plans",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
       },
       {
         "kind": "api",
@@ -9005,20 +8888,62 @@
   {
     "name": "Policies",
     "canonicalKey": "policy",
-    "aliases": [],
+    "aliases": [
+      "Policy"
+    ],
     "kinds": [
+      "api",
       "page"
     ],
     "routes": [
-      "/policies"
+      "/policies",
+      "/policy"
     ],
     "sourceProjects": [
-      "AIHIPAATrainingComplianceAuditor"
+      "AIDentalLabCaseManager",
+      "AIHIPAATrainingComplianceAuditor",
+      "AIHealthcareBillingOptimizer",
+      "AIHospiceCareManager",
+      "AIHospitalBedResourceOptimizer",
+      "AIMedicalDeviceComplianceManager",
+      "AIPhysicalTherapyMovementAnalyzer"
     ],
     "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      "healthcare-life-sciences/dental-practice-manager",
+      "healthcare-life-sciences/elder-care-companion",
+      "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/pharmacy-operations-manager",
+      "healthcare-life-sciences/physical-therapy-movement-analyzer"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIHospitalBedResourceOptimizer",
+        "path": "backend/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospiceCareManager",
+        "path": "server/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDentalLabCaseManager",
+        "path": "backend/routes/governedWorkflow.js:29",
+        "route": "/policy",
+        "originApp": "healthcare-life-sciences/dental-practice-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
+        "path": "backend/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
@@ -9029,15 +8954,29 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1640",
+        "path": "frontend/src/App.jsx:1626",
         "route": "/policies",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:411",
+        "path": "frontend/src/App.jsx:397",
         "route": "/policies",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "backend/src/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "server/governance/routerFactory.js:52",
+        "route": "/policy",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -9176,7 +9115,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:470",
+        "path": "server/routes/ai.js:471",
         "route": "/predicate-finder",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -9220,10 +9159,10 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIIndustrialIoTAnomalyDetector",
-        "path": "backend/routes/predictive.js:84",
-        "route": "/:id/predict",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+        "sourceProject": "AIAutomatepharmaceutical",
+        "path": "backend/src/routes/aiFeatures.js:446",
+        "route": "/regulatory-calendar/predict",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
       },
       {
         "kind": "api",
@@ -9234,10 +9173,10 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIAutomatepharmaceutical",
-        "path": "backend/src/routes/aiFeatures.js:446",
-        "route": "/regulatory-calendar/predict",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
+        "sourceProject": "AIIndustrialIoTAnomalyDetector",
+        "path": "backend/routes/predictive.js:84",
+        "route": "/:id/predict",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
       },
       {
         "kind": "api",
@@ -9321,12 +9260,10 @@
       "Prior Auth Page"
     ],
     "kinds": [
-      "navigation",
       "page"
     ],
     "routes": [
       "/PriorAuthPage",
-      "/dashboard/ai/prior-auth",
       "/dashboard/billing/prior-auth",
       "/prior-auth"
     ],
@@ -9359,20 +9296,6 @@
         "sourceProject": "AIHealthcareBillingOptimizer",
         "path": "frontend/src/components/Sidebar.js:19",
         "route": "/prior-auth",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:118",
-        "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/ai/prior-auth/page.tsx",
-        "route": "/dashboard/ai/prior-auth",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
@@ -9656,6 +9579,7 @@
     "name": "Providers",
     "canonicalKey": "provider",
     "aliases": [
+      "Provider",
       "Provider Management",
       "Providers Page"
     ],
@@ -9666,16 +9590,21 @@
     ],
     "routes": [
       "/ProvidersPage",
+      "/api/callbacks/:provider",
       "/dashboard/settings/providers",
       "/providers"
     ],
     "sourceProjects": [
+      "AIAgingInPlaceHomeModificationAssessor",
+      "AIAmbulanceEMSDispatch",
       "AIHealthcareBillingOptimizer",
+      "alzheimers-research-care-operations-hub",
       "dental",
-      "healthcare",
-      "ihss_scheduling"
+      "healthcare"
     ],
     "consolidatedFromApps": [
+      "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged",
+      "healthcare-life-sciences/ambulance-ems-dispatch",
       "healthcare-life-sciences/coaching-wellness-merged",
       "healthcare-life-sciences/dental-practice-manager",
       "healthcare-life-sciences/hipaa-training-compliance-auditor"
@@ -9683,8 +9612,22 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "ihss_scheduling",
-        "path": "backend/routes/hrisSync.js:13",
+        "sourceProject": "AIAmbulanceEMSDispatch",
+        "path": "server/routes/governedWorkflow.js:33",
+        "route": "/providers",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "alzheimers-research-care-operations-hub",
+        "path": "src/app.js:68",
+        "route": "/api/callbacks/:provider",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAgingInPlaceHomeModificationAssessor",
+        "path": "backend/routes/governedWorkflow.js:33",
         "route": "/providers",
         "originApp": "healthcare-life-sciences/coaching-wellness-merged"
       },
@@ -9719,7 +9662,7 @@
       {
         "kind": "navigation",
         "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:137",
+        "path": "src/components/layout/Sidebar.tsx:129",
         "route": "",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -9895,7 +9838,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1658",
+        "path": "frontend/src/App.jsx:1644",
         "route": "/quiz-analytics",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -9938,13 +9881,6 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIPharmacyOperationsManager",
-        "path": "backend/routes/notifications.js:39",
-        "route": "/:id/read",
-        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIHealthcareCompanion",
         "path": "server/routes/notifications.js:45",
         "route": "/:id/read",
@@ -9952,10 +9888,10 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
-        "path": "backend/routes/messages.js:56",
+        "sourceProject": "AIPharmacyOperationsManager",
+        "path": "backend/routes/notifications.js:39",
         "route": "/:id/read",
-        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
       },
       {
         "kind": "api",
@@ -9963,6 +9899,13 @@
         "path": "backend/routes/notifications.js:130",
         "route": "/:id/read",
         "originApp": "healthcare-life-sciences/dental-practice-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
+        "path": "backend/routes/messages.js:56",
+        "route": "/:id/read",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
       },
       {
         "kind": "page",
@@ -10072,7 +10015,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1826",
+        "path": "server/routes/ai.js:1827",
         "route": "/recall-response",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -10176,19 +10119,29 @@
       "page"
     ],
     "routes": [
+      "/api/records",
       "/portal/records",
       "/record",
       "/records"
     ],
     "sourceProjects": [
       "AIpoweredembryo",
+      "alzheimers-research-care-operations-hub",
       "healthcare"
     ],
     "consolidatedFromApps": [
+      "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged",
       "healthcare-life-sciences/hipaa-training-compliance-auditor",
       "healthcare-life-sciences/industrial-io-t-anomaly-detector"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "alzheimers-research-care-operations-hub",
+        "path": "src/app.js:268",
+        "route": "/api/records",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
       {
         "kind": "api",
         "sourceProject": "AIpoweredembryo",
@@ -10215,40 +10168,6 @@
         "sourceProject": "healthcare",
         "path": "src/app/portal/records/page.tsx",
         "route": "/portal/records",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Referral Letter",
-    "canonicalKey": "letter referral",
-    "aliases": [],
-    "kinds": [
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/dashboard/ai/referral-letter"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:123",
-        "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/ai/referral-letter/page.tsx",
-        "route": "/dashboard/ai/referral-letter",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -10319,14 +10238,14 @@
       "AIOptometryAssistant",
       "AIPathologySlideAnalyzer",
       "AIPhysicalTherapyMovementAnalyzer",
+      "AIRadiologyReportGenerator",
       "AIRemotePatientMonitoring",
       "AIResearchLiteratureAgent",
       "AIVeterinaryClinicManager",
       "AIpoweredembryo",
       "coaching-wellness",
       "healthcare",
-      "ihss_scheduling",
-      "tetrascience"
+      "ihss_scheduling"
     ],
     "consolidatedFromApps": [
       "healthcare-life-sciences/acceleratedrug",
@@ -10343,36 +10262,15 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIBloodBankDonationCenter",
-        "path": "backend/routes/auth.js:50",
-        "route": "/register",
-        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIHealthcareCompanion",
-        "path": "server/routes/auth.js:10",
-        "route": "/register",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIRemotePatientMonitoring",
-        "path": "backend/src/routes/auth.js:36",
-        "route": "/register",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIAmbulanceEMSDispatch",
-        "path": "server/routes/auth.js:47",
+        "path": "server/routes/auth.js:46",
         "route": "/register",
         "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
       },
       {
         "kind": "api",
         "sourceProject": "AIDrugInteractionChecker",
-        "path": "backend/src/routes/auth.js:31",
+        "path": "backend/src/routes/auth.js:32",
         "route": "/register",
         "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
       },
@@ -10385,29 +10283,43 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIIndustrialIoTAnomalyDetector",
-        "path": "backend/routes/auth.js:9",
+        "sourceProject": "AIRadiologyReportGenerator",
+        "path": "server/routes/auth.js:6",
         "route": "/register",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
       },
       {
         "kind": "api",
-        "sourceProject": "AIpoweredembryo",
-        "path": "backend/routes/auth.js:21",
+        "sourceProject": "AIHealthcareCompanion",
+        "path": "server/routes/auth.js:12",
         "route": "/register",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
       },
       {
         "kind": "api",
-        "sourceProject": "tetrascience",
-        "path": "backend/src/routes/auth.ts:54",
+        "sourceProject": "AIRemotePatientMonitoring",
+        "path": "backend/src/routes/auth.js:37",
         "route": "/register",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBloodBankDonationCenter",
+        "path": "backend/routes/auth.js:51",
+        "route": "/register",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAcceleratedrug",
+        "path": "backend/src/routes/auth.js:58",
+        "route": "/register",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
       },
       {
         "kind": "api",
         "sourceProject": "AIClinicalTrialMatching",
-        "path": "backend/src/routes/auth.js:26",
+        "path": "backend/src/routes/auth.js:27",
         "route": "/register",
         "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
       },
@@ -10420,10 +10332,17 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIAcceleratedrug",
-        "path": "backend/src/routes/auth.js:56",
+        "sourceProject": "AIIndustrialIoTAnomalyDetector",
+        "path": "backend/routes/auth.js:9",
         "route": "/register",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIpoweredembryo",
+        "path": "backend/routes/auth.js:24",
+        "route": "/register",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
       },
       {
         "kind": "api",
@@ -10442,14 +10361,14 @@
       {
         "kind": "api",
         "sourceProject": "ihss_scheduling",
-        "path": "backend/routes/auth.js:7",
+        "path": "backend/routes/auth.js:10",
         "route": "/register",
         "originApp": "healthcare-life-sciences/coaching-wellness-merged"
       },
       {
         "kind": "api",
         "sourceProject": "AIElderCareCompanion",
-        "path": "backend/routes/auth.js:46",
+        "path": "backend/routes/auth.js:39",
         "route": "/register",
         "originApp": "healthcare-life-sciences/elder-care-companion"
       },
@@ -10470,7 +10389,7 @@
       {
         "kind": "api",
         "sourceProject": "AIOptometryAssistant",
-        "path": "backend/src/routes/auth.js:9",
+        "path": "backend/src/routes/auth.js:10",
         "route": "/register",
         "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
       },
@@ -10484,7 +10403,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVeterinaryClinicManager",
-        "path": "server/routes/auth.js:8",
+        "path": "server/routes/auth.js:11",
         "route": "/register",
         "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
       },
@@ -10547,7 +10466,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:424",
+        "path": "server/routes/ai.js:425",
         "route": "/regulatory-pathway",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -10575,14 +10494,14 @@
       {
         "kind": "api",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "backend/src/server.js:175",
+        "path": "backend/src/server.js:126",
         "route": "/api/reminders",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1657",
+        "path": "frontend/src/App.jsx:1643",
         "route": "/reminders",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -10799,7 +10718,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:248",
+        "path": "server/routes/ai.js:249",
         "route": "/document-review",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -10920,7 +10839,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:993",
+        "path": "server/routes/ai.js:994",
         "route": "/risk-matrix-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -10946,7 +10865,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:932",
+        "path": "server/routes/ai.js:933",
         "route": "/risk-mitigation-advisor",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -10972,7 +10891,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:140",
+        "path": "server/routes/ai.js:141",
         "route": "/risk-prediction",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -11005,49 +10924,15 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1644",
+        "path": "frontend/src/App.jsx:1630",
         "route": "/risk-register",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:412",
+        "path": "frontend/src/App.jsx:398",
         "route": "/risk-register",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Risk Stratification",
-    "canonicalKey": "risk stratification",
-    "aliases": [],
-    "kinds": [
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/dashboard/ai/risk-stratification"
-    ],
-    "sourceProjects": [
-      "healthcare"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:119",
-        "route": "",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "healthcare",
-        "path": "src/app/dashboard/ai/risk-stratification/page.tsx",
-        "route": "/dashboard/ai/risk-stratification",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -11074,6 +10959,32 @@
         "sourceProject": "healthcare",
         "path": "src/app/robots.ts",
         "route": "/robots",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Routes D Ts",
+    "canonicalKey": "d route ts",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "./.next/types/routes.d.ts"
+    ],
+    "sourceProjects": [
+      "healthcare"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "healthcare",
+        "path": "next-env.d.ts:3",
+        "route": "./.next/types/routes.d.ts",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -11131,7 +11042,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1647",
+        "path": "frontend/src/App.jsx:1633",
         "route": "/sanctions",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -11260,7 +11171,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:468",
+        "path": "frontend/src/App.jsx:454",
         "route": "/ai/security-assessment",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -11287,7 +11198,7 @@
       {
         "kind": "navigation",
         "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:139",
+        "path": "src/components/layout/Sidebar.tsx:131",
         "route": "",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -11424,7 +11335,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:562",
+        "path": "server/routes/ai.js:563",
         "route": "/standard-comparison",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -11450,7 +11361,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:516",
+        "path": "server/routes/ai.js:517",
         "route": "/standard-interpreter",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -11519,7 +11430,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1708",
+        "path": "server/routes/ai.js:1709",
         "route": "/submission-package",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -11545,7 +11456,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1766",
+        "path": "server/routes/ai.js:1767",
         "route": "/submission-review",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -11631,7 +11542,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1315",
+        "path": "server/routes/ai.js:1316",
         "route": "/supplier-audit-prep",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -11657,34 +11568,8 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1261",
+        "path": "server/routes/ai.js:1262",
         "route": "/supplier-risk-assessment",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      }
-    ]
-  },
-  {
-    "name": "Suppliers Page",
-    "canonicalKey": "suppliers",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/SuppliersPage"
-    ],
-    "sourceProjects": [
-      "AIMedicalDeviceComplianceManager"
-    ],
-    "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "client/src/pages/SuppliersPage.jsx",
-        "route": "/SuppliersPage",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -11812,7 +11697,6 @@
       "AIVeterinaryClinicManager",
       "AIhomecompanion",
       "AIpoweredembryo",
-      "ihss_scheduling",
       "industrial-capabilities-in-space"
     ],
     "consolidatedFromApps": [
@@ -11827,20 +11711,6 @@
       "healthcare-life-sciences/physical-therapy-movement-analyzer"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIPatientTriageforER",
-        "path": "frontend/src/App.js:91",
-        "route": "/insights/timeline",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPatientTriageforER",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "healthcare-life-sciences/patient-triagefor-er"
-      },
       {
         "kind": "page",
         "sourceProject": "AIAmbulanceEMSDispatch",
@@ -11884,6 +11754,48 @@
         "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
       },
       {
+        "kind": "page",
+        "sourceProject": "AIPatientTriageforER",
+        "path": "frontend/src/App.js:91",
+        "route": "/insights/timeline",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPatientTriageforER",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAutomatepharmaceutical",
+        "path": "frontend/src/App.jsx:57",
+        "route": "/insights/timeline",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAutomatepharmaceutical",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIClinicalTrialMatching",
+        "path": "frontend/src/App.js:124",
+        "route": "/insights/timeline",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIClinicalTrialMatching",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIIndustrialIoTAnomalyDetector",
         "path": "backend/routes/customViews.js:52",
@@ -11906,13 +11818,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "industrial-capabilities-in-space",
-        "path": "frontend/src/App.tsx:50",
-        "route": "/insights/timeline",
-        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIpoweredembryo",
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
@@ -11927,34 +11832,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIClinicalTrialMatching",
-        "path": "frontend/src/App.js:124",
-        "route": "/insights/timeline",
-        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIClinicalTrialMatching",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "healthcare-life-sciences/alzheimers-research-care-operations-hub-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAutomatepharmaceutical",
-        "path": "frontend/src/App.js:57",
-        "route": "/insights/timeline",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAutomatepharmaceutical",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "healthcare-life-sciences/acceleratedrug"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIhomecompanion",
         "path": "frontend/src/App.jsx:57",
         "route": "/insights/timeline",
@@ -11962,21 +11839,7 @@
       },
       {
         "kind": "page",
-        "sourceProject": "ihss_scheduling",
-        "path": "frontend/src/App.js:118",
-        "route": "/insights/timeline",
-        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIhomecompanion",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "ihss_scheduling",
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
         "originApp": "healthcare-life-sciences/coaching-wellness-merged"
@@ -12026,7 +11889,7 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1628",
+        "path": "frontend/src/App.jsx:1614",
         "route": "/insights/timeline",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       },
@@ -12095,19 +11958,16 @@
     "name": "Training",
     "canonicalKey": "training",
     "aliases": [
-      "Training Page",
-      "Training Records"
+      "Training Page"
     ],
     "kinds": [
       "page"
     ],
     "routes": [
       "/TrainingPage",
-      "/training",
-      "/training-records"
+      "/training"
     ],
     "sourceProjects": [
-      "AIHIPAATrainingComplianceAuditor",
       "AIMedicalDeviceComplianceManager"
     ],
     "consolidatedFromApps": [
@@ -12133,27 +11993,6 @@
         "sourceProject": "AIMedicalDeviceComplianceManager",
         "path": "client/src/pages/TrainingPage.jsx",
         "route": "/TrainingPage",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:111",
-        "route": "/training-records",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:1638",
-        "route": "/training-records",
-        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:408",
-        "route": "/training-records",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -12204,7 +12043,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1175",
+        "path": "server/routes/ai.js:1176",
         "route": "/training-gap-analysis",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -12230,7 +12069,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMedicalDeviceComplianceManager",
-        "path": "server/routes/ai.js:1214",
+        "path": "server/routes/ai.js:1215",
         "route": "/training-plan-generator",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
@@ -12272,8 +12111,48 @@
       {
         "kind": "page",
         "sourceProject": "AIHIPAATrainingComplianceAuditor",
-        "path": "frontend/src/App.jsx:467",
+        "path": "frontend/src/App.jsx:453",
         "route": "/ai/training-recommendation",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "Training Records",
+    "canonicalKey": "record training",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/training-records"
+    ],
+    "sourceProjects": [
+      "AIHIPAATrainingComplianceAuditor"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/App.jsx:111",
+        "route": "/training-records",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/App.jsx:1624",
+        "route": "/training-records",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHIPAATrainingComplianceAuditor",
+        "path": "frontend/src/App.jsx:394",
+        "route": "/training-records",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -12312,25 +12191,154 @@
     ]
   },
   {
-    "name": "Treatment Recs",
-    "canonicalKey": "recs treatment",
-    "aliases": [],
-    "kinds": [
-      "navigation"
+    "name": "Transitions",
+    "canonicalKey": "transition",
+    "aliases": [
+      "Transition"
     ],
-    "routes": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/transition",
+      "/anomalies/:id/transition",
+      "/cases/:id/transition",
+      "/cases/:id/transitions",
+      "/cases/:prescriptionRef/transition",
+      "/plans/:id/transition"
+    ],
     "sourceProjects": [
-      "healthcare"
+      "AIAgingInPlaceHomeModificationAssessor",
+      "AIAmbulanceEMSDispatch",
+      "AIAutomatepharmaceutical",
+      "AIDentalLabCaseManager",
+      "AIDentalPracticeManager",
+      "AIElderCareCompanion",
+      "AIHealthcareBillingOptimizer",
+      "AIHospiceCareManager",
+      "AIHospitalBedResourceOptimizer",
+      "AIIndustrialIoTAnomalyDetector",
+      "AIMedicalDeviceComplianceManager",
+      "AIPharmacyOperationsManager",
+      "AIPhysicalTherapyMovementAnalyzer",
+      "AIVeterinaryClinicManager",
+      "AIpoweredembryo"
     ],
     "consolidatedFromApps": [
-      "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      "healthcare-life-sciences/acceleratedrug",
+      "healthcare-life-sciences/ambulance-ems-dispatch",
+      "healthcare-life-sciences/coaching-wellness-merged",
+      "healthcare-life-sciences/dental-practice-manager",
+      "healthcare-life-sciences/elder-care-companion",
+      "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/industrial-io-t-anomaly-detector",
+      "healthcare-life-sciences/pharmacy-operations-manager",
+      "healthcare-life-sciences/physical-therapy-movement-analyzer"
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "healthcare",
-        "path": "src/components/layout/Sidebar.tsx:121",
-        "route": "",
+        "kind": "api",
+        "sourceProject": "AIAmbulanceEMSDispatch",
+        "path": "server/routes/governedWorkflow.js:189",
+        "route": "/:id/transition",
+        "originApp": "healthcare-life-sciences/ambulance-ems-dispatch"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospitalBedResourceOptimizer",
+        "path": "backend/governance/routerFactory.js:225",
+        "route": "/cases/:id/transitions",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPharmacyOperationsManager",
+        "path": "backend/routes/dispensingWorkflow.js:86",
+        "route": "/cases/:prescriptionRef/transition",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAutomatepharmaceutical",
+        "path": "backend/src/routes/evidenceCases.js:5",
+        "route": "/:id/transition",
+        "originApp": "healthcare-life-sciences/acceleratedrug"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIIndustrialIoTAnomalyDetector",
+        "path": "backend/routes/governedIoT.js:5",
+        "route": "/anomalies/:id/transition",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIpoweredembryo",
+        "path": "backend/routes/authoritative.js:11",
+        "route": "/cases/:id/transition",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAgingInPlaceHomeModificationAssessor",
+        "path": "backend/routes/governedWorkflow.js:189",
+        "route": "/:id/transition",
+        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIElderCareCompanion",
+        "path": "backend/routes/careOperations.js:80",
+        "route": "/plans/:id/transition",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHospiceCareManager",
+        "path": "server/governance/routerFactory.js:225",
+        "route": "/cases/:id/transitions",
+        "originApp": "healthcare-life-sciences/elder-care-companion"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDentalLabCaseManager",
+        "path": "backend/routes/governedWorkflow.js:111",
+        "route": "/cases/:id/transitions",
+        "originApp": "healthcare-life-sciences/dental-practice-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDentalPracticeManager",
+        "path": "backend/routes/careCoordination.js:37",
+        "route": "/cases/:id/transition",
+        "originApp": "healthcare-life-sciences/dental-practice-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhysicalTherapyMovementAnalyzer",
+        "path": "backend/governance/routerFactory.js:225",
+        "route": "/cases/:id/transitions",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVeterinaryClinicManager",
+        "path": "server/routes/careWorkflow.js:5",
+        "route": "/:id/transition",
+        "originApp": "healthcare-life-sciences/physical-therapy-movement-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareBillingOptimizer",
+        "path": "backend/src/governance/routerFactory.js:225",
+        "route": "/cases/:id/transitions",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMedicalDeviceComplianceManager",
+        "path": "server/governance/routerFactory.js:225",
+        "route": "/cases/:id/transitions",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -12400,6 +12408,44 @@
         "sourceProject": "healthcare",
         "path": "ios-app/PracticeFlux/Core/Networking/Endpoints.swift:223",
         "route": "/messages/unread-count",
+        "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
+      }
+    ]
+  },
+  {
+    "name": "User",
+    "canonicalKey": "user",
+    "aliases": [
+      "Users"
+    ],
+    "kinds": [
+      "api",
+      "model"
+    ],
+    "routes": [
+      "/users"
+    ],
+    "sourceProjects": [
+      "AIHealthcareCompanion",
+      "healthcare"
+    ],
+    "consolidatedFromApps": [
+      "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/patient-triagefor-er"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIHealthcareCompanion",
+        "path": "server/routes/admin.js:32",
+        "route": "/users",
+        "originApp": "healthcare-life-sciences/patient-triagefor-er"
+      },
+      {
+        "kind": "model",
+        "sourceProject": "healthcare",
+        "path": "ios-app/PracticeFlux/Core/Models/User.swift",
+        "route": "",
         "originApp": "healthcare-life-sciences/hipaa-training-compliance-auditor"
       }
     ]
@@ -12518,24 +12564,51 @@
     ],
     "routes": [
       "/:id/verify",
+      "/audit/verify",
       "/kiosk/verify"
     ],
     "sourceProjects": [
+      "AIBloodBankDonationCenter",
       "AIHealthcareBillingOptimizer",
       "AIPharmacyOperationsManager",
-      "healthcare"
+      "healthcare",
+      "ihss_scheduling",
+      "tetrascience"
     ],
     "consolidatedFromApps": [
+      "healthcare-life-sciences/coaching-wellness-merged",
       "healthcare-life-sciences/hipaa-training-compliance-auditor",
+      "healthcare-life-sciences/industrial-io-t-anomaly-detector",
       "healthcare-life-sciences/pharmacy-operations-manager"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIBloodBankDonationCenter",
+        "path": "backend/routes/allocationWorkflows.js:46",
+        "route": "/:id/verify",
+        "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPharmacyOperationsManager",
         "path": "backend/routes/prescriptions.js:83",
         "route": "/:id/verify",
         "originApp": "healthcare-life-sciences/pharmacy-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "tetrascience",
+        "path": "backend/src/routes/assayWorkflow.ts:15",
+        "route": "/audit/verify",
+        "originApp": "healthcare-life-sciences/industrial-io-t-anomaly-detector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ihss_scheduling",
+        "path": "backend/routes/care.js:148",
+        "route": "/audit/verify",
+        "originApp": "healthcare-life-sciences/coaching-wellness-merged"
       },
       {
         "kind": "api",
